@@ -2,7 +2,7 @@
   "address": "0x2002338EBCD3076159a3943e4F1ee398453B0770",
   "symbol": "MUx",
   "name": "Micron Technology",
-  "snapshot": "2026-11-28T17:42:59.165751+00:00",
+  "snapshot": "2026-11-29T17:47:43.281048+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -111,6 +111,12 @@
     },
     {
       "date": "2026-11-28",
+      "organic_share_pct": 2.7,
+      "organic_holders": 4,
+      "reported_holders": 150
+    },
+    {
+      "date": "2026-11-29",
       "organic_share_pct": 2.7,
       "organic_holders": 4,
       "reported_holders": 150

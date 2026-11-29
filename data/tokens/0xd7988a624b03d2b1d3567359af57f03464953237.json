@@ -2,7 +2,7 @@
   "address": "0xD7988a624b03D2b1D3567359aF57f03464953237",
   "symbol": "YLDEX",
   "name": "Franklin ClearBridge Enhanced In",
-  "snapshot": "2026-11-28T17:42:59.165751+00:00",
+  "snapshot": "2026-11-29T17:47:43.281048+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 20.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 184599.11,
+    "market_cap_usd": 184666.23,
     "holders_fetched": 7087,
     "transfers_fetched": 2000
   },
@@ -111,6 +111,12 @@
     },
     {
       "date": "2026-11-28",
+      "organic_share_pct": 9.9,
+      "organic_holders": 699,
+      "reported_holders": 7087
+    },
+    {
+      "date": "2026-11-29",
       "organic_share_pct": 9.9,
       "organic_holders": 699,
       "reported_holders": 7087

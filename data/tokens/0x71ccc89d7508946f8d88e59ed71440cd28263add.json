@@ -2,7 +2,7 @@
   "address": "0x71cCc89D7508946f8D88e59Ed71440cd28263ADD",
   "symbol": "VEL",
   "name": "Velusia",
-  "snapshot": "2026-11-28T17:42:59.165751+00:00",
+  "snapshot": "2026-11-29T17:47:43.281048+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 60.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 37315.9,
+    "market_cap_usd": 37329.47,
     "holders_fetched": 3534,
     "transfers_fetched": 2000
   },
@@ -123,6 +123,12 @@
     },
     {
       "date": "2026-11-28",
+      "organic_share_pct": 25.5,
+      "organic_holders": 901,
+      "reported_holders": 3534
+    },
+    {
+      "date": "2026-11-29",
       "organic_share_pct": 25.5,
       "organic_holders": 901,
       "reported_holders": 3534
