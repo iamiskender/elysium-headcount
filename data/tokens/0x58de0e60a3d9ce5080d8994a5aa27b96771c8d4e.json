@@ -2,7 +2,7 @@
   "address": "0x58DE0e60a3d9ce5080D8994a5Aa27b96771C8D4e",
   "symbol": "bunnyhood",
   "name": "Bunny  Hood",
-  "snapshot": "2026-11-29T17:47:43.281048+00:00",
+  "snapshot": "2026-12-04T10:14:26.590336+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 13.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 2861.54,
+    "market_cap_usd": 2923.21,
     "holders_fetched": 712,
     "transfers_fetched": 754
   },
@@ -117,6 +117,12 @@
     },
     {
       "date": "2026-11-29",
+      "organic_share_pct": 4.1,
+      "organic_holders": 29,
+      "reported_holders": 712
+    },
+    {
+      "date": "2026-12-04",
       "organic_share_pct": 4.1,
       "organic_holders": 29,
       "reported_holders": 712

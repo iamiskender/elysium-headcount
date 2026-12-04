@@ -2,7 +2,7 @@
   "address": "0xA73242ec27a85A4314F63a436Ff0160BF49396F7",
   "symbol": "AXE",
   "name": "Axelar Network",
-  "snapshot": "2026-11-29T17:47:43.281048+00:00",
+  "snapshot": "2026-12-04T10:14:26.590336+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -117,6 +117,12 @@
     },
     {
       "date": "2026-11-29",
+      "organic_share_pct": 3.4,
+      "organic_holders": 5,
+      "reported_holders": 149
+    },
+    {
+      "date": "2026-12-04",
       "organic_share_pct": 3.4,
       "organic_holders": 5,
       "reported_holders": 149

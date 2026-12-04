@@ -2,7 +2,7 @@
   "address": "0x2b2e2EB8eff425bF54e0b498A1dCCb863b60319d",
   "symbol": "CHA",
   "name": "Charango",
-  "snapshot": "2026-11-29T17:47:43.281048+00:00",
+  "snapshot": "2026-12-04T10:14:26.590336+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 46.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5832.92,
+    "market_cap_usd": 5958.62,
     "holders_fetched": 3743,
     "transfers_fetched": 2000
   },
@@ -129,6 +129,12 @@
     },
     {
       "date": "2026-11-29",
+      "organic_share_pct": 24.7,
+      "organic_holders": 923,
+      "reported_holders": 3743
+    },
+    {
+      "date": "2026-12-04",
       "organic_share_pct": 24.7,
       "organic_holders": 923,
       "reported_holders": 3743

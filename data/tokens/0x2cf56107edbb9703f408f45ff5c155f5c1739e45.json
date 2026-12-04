@@ -2,7 +2,7 @@
   "address": "0x2CF56107edbb9703F408f45ff5c155f5C1739E45",
   "symbol": "KIMCHI",
   "name": "KIMCHI",
-  "snapshot": "2026-11-29T17:47:43.281048+00:00",
+  "snapshot": "2026-12-04T10:14:26.590336+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -117,6 +117,12 @@
     },
     {
       "date": "2026-11-29",
+      "organic_share_pct": 12.8,
+      "organic_holders": 23,
+      "reported_holders": 181
+    },
+    {
+      "date": "2026-12-04",
       "organic_share_pct": 12.8,
       "organic_holders": 23,
       "reported_holders": 181
