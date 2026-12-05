@@ -2,7 +2,7 @@
   "address": "0xF4D906DefEFca8cC6FE6556A51C52583a5255c9a",
   "symbol": "PEPE",
   "name": "PEPE",
-  "snapshot": "2026-12-04T10:14:26.590336+00:00",
+  "snapshot": "2026-12-05T17:50:19.381646+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4943.7,
+    "market_cap_usd": 4594.45,
     "holders_fetched": 1293,
     "transfers_fetched": 1487
   },
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-04",
+      "organic_share_pct": 3.3,
+      "organic_holders": 42,
+      "reported_holders": 1293
+    },
+    {
+      "date": "2026-12-05",
       "organic_share_pct": 3.3,
       "organic_holders": 42,
       "reported_holders": 1293

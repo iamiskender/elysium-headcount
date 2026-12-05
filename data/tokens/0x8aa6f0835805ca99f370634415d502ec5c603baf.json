@@ -2,7 +2,7 @@
   "address": "0x8aa6F0835805Ca99f370634415d502ec5c603Baf",
   "symbol": "GCR",
   "name": "Gigantic Rebirth",
-  "snapshot": "2026-12-04T10:14:26.590336+00:00",
+  "snapshot": "2026-12-05T17:50:19.381646+00:00",
   "latest": {
     "status": "partial",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 73.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 401889.15,
+    "market_cap_usd": 373497.68,
     "holders_fetched": 10000,
     "transfers_fetched": 2000
   },

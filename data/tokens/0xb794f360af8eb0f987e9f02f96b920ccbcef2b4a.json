@@ -2,7 +2,7 @@
   "address": "0xB794F360af8Eb0F987E9F02F96b920cCbcef2b4a",
   "symbol": "YAHE",
   "name": "YarHunter",
-  "snapshot": "2026-12-04T10:14:26.590336+00:00",
+  "snapshot": "2026-12-05T17:50:19.381646+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -123,6 +123,12 @@
     },
     {
       "date": "2026-12-04",
+      "organic_share_pct": 4.4,
+      "organic_holders": 7,
+      "reported_holders": 161
+    },
+    {
+      "date": "2026-12-05",
       "organic_share_pct": 4.4,
       "organic_holders": 7,
       "reported_holders": 161
