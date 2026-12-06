@@ -2,7 +2,7 @@
   "address": "0x686F0f544ab4F2B1029345C28B0fe70Af2ef3f18",
   "symbol": "ELYSIUM",
   "name": "ELYSIUM",
-  "snapshot": "2026-12-05T17:50:19.381646+00:00",
+  "snapshot": "2026-12-06T17:47:01.098238+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 56871.41,
+    "market_cap_usd": 59055.31,
     "holders_fetched": 1919,
     "transfers_fetched": 2000
   },
@@ -171,6 +171,12 @@
     },
     {
       "date": "2026-12-05",
+      "organic_share_pct": 13.7,
+      "organic_holders": 263,
+      "reported_holders": 1919
+    },
+    {
+      "date": "2026-12-06",
       "organic_share_pct": 13.7,
       "organic_holders": 263,
       "reported_holders": 1919

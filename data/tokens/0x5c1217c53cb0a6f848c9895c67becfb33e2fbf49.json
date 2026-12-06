@@ -2,7 +2,7 @@
   "address": "0x5C1217C53cB0A6f848c9895C67bECFB33e2fBF49",
   "symbol": "ELI",
   "name": "Elicat",
-  "snapshot": "2026-12-05T17:50:19.381646+00:00",
+  "snapshot": "2026-12-06T17:47:01.098238+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4239.73,
+    "market_cap_usd": 4402.54,
     "holders_fetched": 1508,
     "transfers_fetched": 2000
   },
@@ -129,6 +129,12 @@
     },
     {
       "date": "2026-12-05",
+      "organic_share_pct": 9.3,
+      "organic_holders": 140,
+      "reported_holders": 1508
+    },
+    {
+      "date": "2026-12-06",
       "organic_share_pct": 9.3,
       "organic_holders": 140,
       "reported_holders": 1508
