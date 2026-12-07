@@ -2,7 +2,7 @@
   "address": "0xd299274c84090DAE2D5cfE3a012134b139Ef96C1",
   "symbol": "PRAYCAT",
   "name": "Pray Cat",
-  "snapshot": "2026-12-06T17:47:01.098238+00:00",
+  "snapshot": "2026-12-07T19:23:15.823768+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": null,
     "farm_sample_n": 0,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4030.98,
+    "market_cap_usd": 3854.97,
     "holders_fetched": 172,
     "transfers_fetched": 174
   },
@@ -135,6 +135,12 @@
     },
     {
       "date": "2026-12-06",
+      "organic_share_pct": 68.8,
+      "organic_holders": 117,
+      "reported_holders": 172
+    },
+    {
+      "date": "2026-12-07",
       "organic_share_pct": 68.8,
       "organic_holders": 117,
       "reported_holders": 172
