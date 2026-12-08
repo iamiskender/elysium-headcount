@@ -2,7 +2,7 @@
   "address": "0xB794F360af8Eb0F987E9F02F96b920cCbcef2b4a",
   "symbol": "YAHE",
   "name": "YarHunter",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -14,9 +14,9 @@
     "eoa_holders": 160,
     "clone_wallets": 0,
     "largest_cluster": 13,
-    "cross_token_wallets": 153,
-    "est_organic": 7,
-    "quality_pct": 4.4,
+    "cross_token_wallets": 141,
+    "est_organic": 19,
+    "quality_pct": 11.9,
     "pool_share_pct": 12.5,
     "top_eoa_share_pct": 24.5,
     "pool_buys_seen": 900,
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 4.4,
       "organic_holders": 7,
+      "reported_holders": 161
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 11.9,
+      "organic_holders": 19,
       "reported_holders": 161
     }
   ],

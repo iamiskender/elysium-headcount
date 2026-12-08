@@ -2,7 +2,7 @@
   "address": "0x2CF56107edbb9703F408f45ff5c155f5C1739E45",
   "symbol": "KIMCHI",
   "name": "KIMCHI",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -14,9 +14,9 @@
     "eoa_holders": 180,
     "clone_wallets": 94,
     "largest_cluster": 47,
-    "cross_token_wallets": 157,
-    "est_organic": 23,
-    "quality_pct": 12.8,
+    "cross_token_wallets": 148,
+    "est_organic": 32,
+    "quality_pct": 17.8,
     "pool_share_pct": 1.1,
     "top_eoa_share_pct": 96.2,
     "pool_buys_seen": 956,
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 12.8,
       "organic_holders": 23,
+      "reported_holders": 181
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 17.8,
+      "organic_holders": 32,
       "reported_holders": 181
     }
   ],

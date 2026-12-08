@@ -2,10 +2,10 @@
   "address": "0x58A6b2459a4A820AC316880938e15379Ba2f8d9e",
   "symbol": "SIERRA",
   "name": "JAVIER",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F11",
+    "family": "F12",
     "family_size": 2,
     "symbol": "SIERRA",
     "name": "JAVIER",
@@ -14,8 +14,8 @@
     "eoa_holders": 6275,
     "clone_wallets": 4787,
     "largest_cluster": 1748,
-    "cross_token_wallets": 5207,
-    "est_organic": 1017,
+    "cross_token_wallets": 5206,
+    "est_organic": 1018,
     "quality_pct": 16.2,
     "pool_share_pct": 53.5,
     "top_eoa_share_pct": 39.6,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 73.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 41069.67,
+    "market_cap_usd": 41199.97,
     "holders_fetched": 6276,
     "transfers_fetched": 2000
   },
@@ -155,6 +155,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 16.2,
       "organic_holders": 1017,
+      "reported_holders": 6276
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 16.2,
+      "organic_holders": 1018,
       "reported_holders": 6276
     }
   ],

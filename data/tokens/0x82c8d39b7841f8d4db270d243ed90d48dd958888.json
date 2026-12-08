@@ -2,11 +2,11 @@
   "address": "0x82C8d39B7841f8d4db270d243Ed90d48DD958888",
   "symbol": "KM",
   "name": "Kinetiq Morning",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F2",
-    "family_size": 27,
+    "family": "F7",
+    "family_size": 9,
     "symbol": "KM",
     "name": "Kinetiq Morning",
     "address": "0x82C8d39B7841f8d4db270d243Ed90d48DD958888",
@@ -177,6 +177,12 @@
     },
     {
       "date": "2026-12-07",
+      "organic_share_pct": 2.1,
+      "organic_holders": 42,
+      "reported_holders": 2025
+    },
+    {
+      "date": "2026-12-08",
       "organic_share_pct": 2.1,
       "organic_holders": 42,
       "reported_holders": 2025

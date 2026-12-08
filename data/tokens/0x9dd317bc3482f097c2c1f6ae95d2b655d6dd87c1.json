@@ -2,7 +2,7 @@
   "address": "0x9DD317bC3482f097c2c1f6aE95D2b655d6Dd87c1",
   "symbol": "TOTEM",
   "name": "Elysium Totem",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "F15",
@@ -14,9 +14,9 @@
     "eoa_holders": 675,
     "clone_wallets": 482,
     "largest_cluster": 400,
-    "cross_token_wallets": 649,
-    "est_organic": 26,
-    "quality_pct": 3.9,
+    "cross_token_wallets": 648,
+    "est_organic": 27,
+    "quality_pct": 4.0,
     "pool_share_pct": 77.8,
     "top_eoa_share_pct": 13.8,
     "pool_buys_seen": 1914,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 80.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 9874.12,
+    "market_cap_usd": 9905.45,
     "holders_fetched": 676,
     "transfers_fetched": 1928
   },
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 3.9,
       "organic_holders": 26,
+      "reported_holders": 676
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 4.0,
+      "organic_holders": 27,
       "reported_holders": 676
     }
   ],

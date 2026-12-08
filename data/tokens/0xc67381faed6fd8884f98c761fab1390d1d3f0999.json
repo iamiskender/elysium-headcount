@@ -2,10 +2,10 @@
   "address": "0xc67381fAed6fd8884f98C761Fab1390d1d3f0999",
   "symbol": "KM",
   "name": "Kinetiq Monster",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F12",
+    "family": "F13",
     "family_size": 2,
     "symbol": "KM",
     "name": "Kinetiq Monster",
@@ -14,9 +14,9 @@
     "eoa_holders": 3299,
     "clone_wallets": 3134,
     "largest_cluster": 1571,
-    "cross_token_wallets": 2080,
-    "est_organic": 146,
-    "quality_pct": 4.4,
+    "cross_token_wallets": 2075,
+    "est_organic": 151,
+    "quality_pct": 4.6,
     "pool_share_pct": 45.7,
     "top_eoa_share_pct": 51.2,
     "pool_buys_seen": 1985,
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 4.4,
       "organic_holders": 146,
+      "reported_holders": 3301
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 4.6,
+      "organic_holders": 151,
       "reported_holders": 3301
     }
   ],

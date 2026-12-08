@@ -2,7 +2,7 @@
   "address": "0xd86183E0bE2A1E394097F0E3f9dc1d9939082563",
   "symbol": "Wayne",
   "name": "Wayne",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -14,9 +14,9 @@
     "eoa_holders": 151,
     "clone_wallets": 0,
     "largest_cluster": 12,
-    "cross_token_wallets": 146,
-    "est_organic": 5,
-    "quality_pct": 3.3,
+    "cross_token_wallets": 138,
+    "est_organic": 13,
+    "quality_pct": 8.6,
     "pool_share_pct": 13.1,
     "top_eoa_share_pct": 24.5,
     "pool_buys_seen": 827,
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 3.3,
       "organic_holders": 5,
+      "reported_holders": 152
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 8.6,
+      "organic_holders": 13,
       "reported_holders": 152
     }
   ],

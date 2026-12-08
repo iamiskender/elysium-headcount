@@ -2,7 +2,7 @@
   "address": "0x6a68dC75aa7b86f2D2866240a63A5036bcC6E9f3",
   "symbol": "RM",
   "name": "Rig Mbappe",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 624,
     "clone_wallets": 374,
     "largest_cluster": 44,
-    "cross_token_wallets": 529,
+    "cross_token_wallets": 530,
     "est_organic": 46,
     "quality_pct": 7.4,
     "pool_share_pct": 91.8,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4066.96,
+    "market_cap_usd": 4079.86,
     "holders_fetched": 626,
     "transfers_fetched": 630
   },
@@ -141,6 +141,12 @@
     },
     {
       "date": "2026-12-07",
+      "organic_share_pct": 7.4,
+      "organic_holders": 46,
+      "reported_holders": 626
+    },
+    {
+      "date": "2026-12-08",
       "organic_share_pct": 7.4,
       "organic_holders": 46,
       "reported_holders": 626

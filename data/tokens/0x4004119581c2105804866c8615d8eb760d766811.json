@@ -2,7 +2,7 @@
   "address": "0x4004119581c2105804866C8615d8eb760D766811",
   "symbol": "DRIP",
   "name": "HyperDrip",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -15,8 +15,8 @@
     "clone_wallets": 407,
     "largest_cluster": 205,
     "cross_token_wallets": 404,
-    "est_organic": 8,
-    "quality_pct": 1.9,
+    "est_organic": 9,
+    "quality_pct": 2.2,
     "pool_share_pct": 85.6,
     "top_eoa_share_pct": 11.2,
     "pool_buys_seen": 417,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 3016.67,
+    "market_cap_usd": 3026.25,
     "holders_fetched": 417,
     "transfers_fetched": 418
   },
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 1.9,
       "organic_holders": 8,
+      "reported_holders": 417
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 2.2,
+      "organic_holders": 9,
       "reported_holders": 417
     }
   ],

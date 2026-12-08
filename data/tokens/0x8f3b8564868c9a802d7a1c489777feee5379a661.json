@@ -2,7 +2,7 @@
   "address": "0x8f3B8564868C9A802D7a1C489777FEEe5379A661",
   "symbol": "sky",
   "name": "sky",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 105,
     "clone_wallets": 74,
     "largest_cluster": 74,
-    "cross_token_wallets": 93,
-    "est_organic": 12,
-    "quality_pct": 11.4,
+    "cross_token_wallets": 95,
+    "est_organic": 10,
+    "quality_pct": 9.5,
     "pool_share_pct": 92.5,
     "top_eoa_share_pct": 6.2,
     "pool_buys_seen": 116,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 2588.02,
+    "market_cap_usd": 2596.23,
     "holders_fetched": 106,
     "transfers_fetched": 118
   },
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 11.4,
       "organic_holders": 12,
+      "reported_holders": 106
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 9.5,
+      "organic_holders": 10,
       "reported_holders": 106
     }
   ],

@@ -2,10 +2,10 @@
   "address": "0xC6e7704A97e2EF91a8da75Cfa290D4cf48Aa3Ba2",
   "symbol": "EDOG",
   "name": "elysium dog",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F3",
+    "family": "F2",
     "family_size": 26,
     "symbol": "EDOG",
     "name": "elysium dog",
@@ -14,9 +14,9 @@
     "eoa_holders": 1250,
     "clone_wallets": 1237,
     "largest_cluster": 800,
-    "cross_token_wallets": 1244,
-    "est_organic": 6,
-    "quality_pct": 0.5,
+    "cross_token_wallets": 1245,
+    "est_organic": 5,
+    "quality_pct": 0.4,
     "pool_share_pct": 91.3,
     "top_eoa_share_pct": 7.0,
     "pool_buys_seen": 1321,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5291.05,
+    "market_cap_usd": 5307.84,
     "holders_fetched": 1251,
     "transfers_fetched": 1329
   },
@@ -179,6 +179,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 0.5,
       "organic_holders": 6,
+      "reported_holders": 1251
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 0.4,
+      "organic_holders": 5,
       "reported_holders": 1251
     }
   ],

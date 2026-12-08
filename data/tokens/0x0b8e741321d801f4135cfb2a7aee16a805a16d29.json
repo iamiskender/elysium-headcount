@@ -2,10 +2,10 @@
   "address": "0x0B8e741321D801F4135Cfb2a7aeE16A805A16d29",
   "symbol": "SIGNAL",
   "name": "signal",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F3",
+    "family": "F2",
     "family_size": 26,
     "symbol": "SIGNAL",
     "name": "signal",
@@ -14,9 +14,9 @@
     "eoa_holders": 1352,
     "clone_wallets": 1241,
     "largest_cluster": 703,
-    "cross_token_wallets": 1260,
-    "est_organic": 92,
-    "quality_pct": 6.8,
+    "cross_token_wallets": 1257,
+    "est_organic": 95,
+    "quality_pct": 7.0,
     "pool_share_pct": 90.0,
     "top_eoa_share_pct": 2.3,
     "pool_buys_seen": 1756,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5770.65,
+    "market_cap_usd": 5788.96,
     "holders_fetched": 1353,
     "transfers_fetched": 2000
   },
@@ -185,6 +185,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 6.8,
       "organic_holders": 92,
+      "reported_holders": 1353
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 7.0,
+      "organic_holders": 95,
       "reported_holders": 1353
     }
   ],

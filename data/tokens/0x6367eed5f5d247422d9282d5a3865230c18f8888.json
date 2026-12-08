@@ -2,11 +2,11 @@
   "address": "0x6367eeD5F5D247422d9282D5a3865230c18f8888",
   "symbol": "EVRT",
   "name": "Elysium Verified Release Test",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F2",
-    "family_size": 27,
+    "family": "F7",
+    "family_size": 9,
     "symbol": "EVRT",
     "name": "Elysium Verified Release Test",
     "address": "0x6367eeD5F5D247422d9282D5a3865230c18f8888",
@@ -177,6 +177,12 @@
     },
     {
       "date": "2026-12-07",
+      "organic_share_pct": 2.0,
+      "organic_holders": 41,
+      "reported_holders": 2053
+    },
+    {
+      "date": "2026-12-08",
       "organic_share_pct": 2.0,
       "organic_holders": 41,
       "reported_holders": 2053

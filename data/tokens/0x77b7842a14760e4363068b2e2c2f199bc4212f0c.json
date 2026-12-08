@@ -2,7 +2,7 @@
   "address": "0x77b7842A14760e4363068B2e2c2f199Bc4212f0C",
   "symbol": "Grump",
   "name": "Grump Guys",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 103,
     "clone_wallets": 65,
     "largest_cluster": 33,
-    "cross_token_wallets": 91,
-    "est_organic": 12,
-    "quality_pct": 11.7,
+    "cross_token_wallets": 84,
+    "est_organic": 16,
+    "quality_pct": 15.5,
     "pool_share_pct": 1.1,
     "top_eoa_share_pct": 98.7,
     "pool_buys_seen": 237,
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 11.7,
       "organic_holders": 12,
+      "reported_holders": 104
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 15.5,
+      "organic_holders": 16,
       "reported_holders": 104
     }
   ],

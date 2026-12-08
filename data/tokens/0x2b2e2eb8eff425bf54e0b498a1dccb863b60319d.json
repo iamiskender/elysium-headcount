@@ -2,10 +2,10 @@
   "address": "0x2b2e2EB8eff425bF54e0b498A1dCCb863b60319d",
   "symbol": "CHA",
   "name": "Charango",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F4",
+    "family": "F3",
     "family_size": 18,
     "symbol": "CHA",
     "name": "Charango",
@@ -14,8 +14,8 @@
     "eoa_holders": 3742,
     "clone_wallets": 2285,
     "largest_cluster": 886,
-    "cross_token_wallets": 2765,
-    "est_organic": 923,
+    "cross_token_wallets": 2764,
+    "est_organic": 924,
     "quality_pct": 24.7,
     "pool_share_pct": 90.7,
     "top_eoa_share_pct": 1.8,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 46.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5499.24,
+    "market_cap_usd": 5516.69,
     "holders_fetched": 3743,
     "transfers_fetched": 2000
   },
@@ -155,6 +155,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 24.7,
       "organic_holders": 923,
+      "reported_holders": 3743
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 24.7,
+      "organic_holders": 924,
       "reported_holders": 3743
     }
   ],

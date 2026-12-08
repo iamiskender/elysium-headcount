@@ -2,10 +2,10 @@
   "address": "0xf5F33b0Bf839cb84D932dF796d3b955653a46797",
   "symbol": "KPURR",
   "name": "kPurr",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F4",
+    "family": "F3",
     "family_size": 18,
     "symbol": "KPURR",
     "name": "kPurr",
@@ -14,9 +14,9 @@
     "eoa_holders": 2135,
     "clone_wallets": 752,
     "largest_cluster": 625,
-    "cross_token_wallets": 1263,
-    "est_organic": 866,
-    "quality_pct": 40.6,
+    "cross_token_wallets": 1265,
+    "est_organic": 864,
+    "quality_pct": 40.5,
     "pool_share_pct": 78.7,
     "top_eoa_share_pct": 0.3,
     "pool_buys_seen": 1996,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 9390.46,
+    "market_cap_usd": 9420.25,
     "holders_fetched": 2136,
     "transfers_fetched": 2000
   },
@@ -155,6 +155,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 40.6,
       "organic_holders": 866,
+      "reported_holders": 2136
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 40.5,
+      "organic_holders": 864,
       "reported_holders": 2136
     }
   ],

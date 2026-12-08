@@ -2,7 +2,7 @@
   "address": "0x038Da8C1Fea337E37E26D89173ad335E3D366210",
   "symbol": "XMilk",
   "name": "Xtra Milk Reserve \ud83e\udd5b",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -14,9 +14,9 @@
     "eoa_holders": 151,
     "clone_wallets": 45,
     "largest_cluster": 17,
-    "cross_token_wallets": 145,
-    "est_organic": 6,
-    "quality_pct": 4.0,
+    "cross_token_wallets": 140,
+    "est_organic": 11,
+    "quality_pct": 7.3,
     "pool_share_pct": 2.6,
     "top_eoa_share_pct": 24.4,
     "pool_buys_seen": 865,
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 4.0,
       "organic_holders": 6,
+      "reported_holders": 152
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 7.3,
+      "organic_holders": 11,
       "reported_holders": 152
     }
   ],

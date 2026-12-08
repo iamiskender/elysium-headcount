@@ -2,11 +2,11 @@
   "address": "0x734600010f49981FdfC7128229CB5CfB528B8888",
   "symbol": "ELYECO",
   "name": "ElysiumEco",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F2",
-    "family_size": 27,
+    "family": "F7",
+    "family_size": 9,
     "symbol": "ELYECO",
     "name": "ElysiumEco",
     "address": "0x734600010f49981FdfC7128229CB5CfB528B8888",
@@ -14,9 +14,9 @@
     "eoa_holders": 1987,
     "clone_wallets": 1499,
     "largest_cluster": 554,
-    "cross_token_wallets": 1922,
-    "est_organic": 37,
-    "quality_pct": 1.9,
+    "cross_token_wallets": 1920,
+    "est_organic": 39,
+    "quality_pct": 2.0,
     "pool_share_pct": 88.7,
     "top_eoa_share_pct": 1.4,
     "pool_buys_seen": 2000,
@@ -179,6 +179,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 1.9,
       "organic_holders": 37,
+      "reported_holders": 1988
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 2.0,
+      "organic_holders": 39,
       "reported_holders": 1988
     }
   ],

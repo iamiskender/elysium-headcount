@@ -2,7 +2,7 @@
   "address": "0x53ef02590775a1FBCD6Ea3f8C08E66947ccFfBf1",
   "symbol": "ChooChoo",
   "name": "ChooChoo",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -14,9 +14,9 @@
     "eoa_holders": 151,
     "clone_wallets": 24,
     "largest_cluster": 16,
-    "cross_token_wallets": 141,
-    "est_organic": 10,
-    "quality_pct": 6.6,
+    "cross_token_wallets": 134,
+    "est_organic": 17,
+    "quality_pct": 11.3,
     "pool_share_pct": 2.6,
     "top_eoa_share_pct": 24.4,
     "pool_buys_seen": 846,
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 6.6,
       "organic_holders": 10,
+      "reported_holders": 152
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 11.3,
+      "organic_holders": 17,
       "reported_holders": 152
     }
   ],

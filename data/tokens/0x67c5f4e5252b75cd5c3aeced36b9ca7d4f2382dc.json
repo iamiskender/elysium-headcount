@@ -2,7 +2,7 @@
   "address": "0x67C5f4E5252b75cD5c3aeCEd36B9CA7D4f2382Dc",
   "symbol": "TEL",
   "name": "Telegramcoin",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -15,8 +15,8 @@
     "clone_wallets": 949,
     "largest_cluster": 357,
     "cross_token_wallets": 943,
-    "est_organic": 32,
-    "quality_pct": 3.0,
+    "est_organic": 33,
+    "quality_pct": 3.1,
     "pool_share_pct": 71.1,
     "top_eoa_share_pct": 0.4,
     "pool_buys_seen": 1982,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 26.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4709.59,
+    "market_cap_usd": 4724.53,
     "holders_fetched": 1064,
     "transfers_fetched": 2000
   },
@@ -185,6 +185,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 3.0,
       "organic_holders": 32,
+      "reported_holders": 1064
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 3.1,
+      "organic_holders": 33,
       "reported_holders": 1064
     }
   ],

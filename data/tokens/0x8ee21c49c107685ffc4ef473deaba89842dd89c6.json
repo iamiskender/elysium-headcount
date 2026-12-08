@@ -2,7 +2,7 @@
   "address": "0x8ee21C49c107685fFc4Ef473dEAba89842Dd89c6",
   "symbol": "CR7",
   "name": "Cristiano Ronaldo",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 445,
     "clone_wallets": 234,
     "largest_cluster": 84,
-    "cross_token_wallets": 207,
+    "cross_token_wallets": 206,
     "est_organic": 121,
     "quality_pct": 27.2,
     "pool_share_pct": 73.2,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 6.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5178.01,
+    "market_cap_usd": 5194.43,
     "holders_fetched": 447,
     "transfers_fetched": 609
   },
@@ -141,6 +141,12 @@
     },
     {
       "date": "2026-12-07",
+      "organic_share_pct": 27.2,
+      "organic_holders": 121,
+      "reported_holders": 447
+    },
+    {
+      "date": "2026-12-08",
       "organic_share_pct": 27.2,
       "organic_holders": 121,
       "reported_holders": 447

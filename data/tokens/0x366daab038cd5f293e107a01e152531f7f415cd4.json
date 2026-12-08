@@ -2,10 +2,10 @@
   "address": "0x366daaB038CD5f293e107a01E152531F7f415Cd4",
   "symbol": "FGFDGFD",
   "name": "FDGFDG",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
-    "family": "F3",
+    "family": "F2",
     "family_size": 26,
     "symbol": "FGFDGFD",
     "name": "FDGFDG",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 3929.9,
+    "market_cap_usd": 3942.37,
     "holders_fetched": 1261,
     "transfers_fetched": 1275
   },
@@ -171,6 +171,12 @@
     },
     {
       "date": "2026-12-07",
+      "organic_share_pct": 0.6,
+      "organic_holders": 8,
+      "reported_holders": 1261
+    },
+    {
+      "date": "2026-12-08",
       "organic_share_pct": 0.6,
       "organic_holders": 8,
       "reported_holders": 1261

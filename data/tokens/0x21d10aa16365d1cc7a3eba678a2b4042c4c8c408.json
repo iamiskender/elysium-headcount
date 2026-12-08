@@ -2,7 +2,7 @@
   "address": "0x21d10AA16365D1Cc7a3ebA678a2b4042C4c8c408",
   "symbol": "MTL",
   "name": "MANTA LIE",
-  "snapshot": "2026-12-07T19:23:15.823768+00:00",
+  "snapshot": "2026-12-08T20:15:21.415851+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 785,
     "clone_wallets": 439,
     "largest_cluster": 52,
-    "cross_token_wallets": 743,
-    "est_organic": 29,
-    "quality_pct": 3.7,
+    "cross_token_wallets": 744,
+    "est_organic": 28,
+    "quality_pct": 3.6,
     "pool_share_pct": 74.4,
     "top_eoa_share_pct": 24.7,
     "pool_buys_seen": 789,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5019.85,
+    "market_cap_usd": 5035.78,
     "holders_fetched": 787,
     "transfers_fetched": 793
   },
@@ -143,6 +143,12 @@
       "date": "2026-12-07",
       "organic_share_pct": 3.7,
       "organic_holders": 29,
+      "reported_holders": 787
+    },
+    {
+      "date": "2026-12-08",
+      "organic_share_pct": 3.6,
+      "organic_holders": 28,
       "reported_holders": 787
     }
   ],
