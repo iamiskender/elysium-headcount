@@ -2,7 +2,7 @@
   "address": "0x54F4740FFCA7455fe0e60282F5B508F36D9B69Cf",
   "symbol": "MAD",
   "name": "Mad Scientists \ud83e\uddea",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -147,6 +147,12 @@
     },
     {
       "date": "2026-12-08",
+      "organic_share_pct": 13.8,
+      "organic_holders": 22,
+      "reported_holders": 160
+    },
+    {
+      "date": "2026-12-09",
       "organic_share_pct": 13.8,
       "organic_holders": 22,
       "reported_holders": 160

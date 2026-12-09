@@ -2,7 +2,7 @@
   "address": "0xF5fD88DEF3a137fdbc37233Ad85D3d9edb2eaB40",
   "symbol": "404",
   "name": "ERROR404",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 3769.61,
+    "market_cap_usd": 4031.29,
     "holders_fetched": 605,
     "transfers_fetched": 608
   },
@@ -147,6 +147,12 @@
     },
     {
       "date": "2026-12-08",
+      "organic_share_pct": 5.1,
+      "organic_holders": 31,
+      "reported_holders": 605
+    },
+    {
+      "date": "2026-12-09",
       "organic_share_pct": 5.1,
       "organic_holders": 31,
       "reported_holders": 605

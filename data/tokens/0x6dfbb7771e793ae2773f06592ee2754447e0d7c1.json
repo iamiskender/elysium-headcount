@@ -2,7 +2,7 @@
   "address": "0x6dfBB7771e793ae2773f06592Ee2754447E0D7C1",
   "symbol": "HYPERBART",
   "name": "HYPERBART",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "F9",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 6744.55,
+    "market_cap_usd": 7212.76,
     "holders_fetched": 196,
     "transfers_fetched": 2000
   },
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-08",
+      "organic_share_pct": 11.8,
+      "organic_holders": 23,
+      "reported_holders": 196
+    },
+    {
+      "date": "2026-12-09",
       "organic_share_pct": 11.8,
       "organic_holders": 23,
       "reported_holders": 196

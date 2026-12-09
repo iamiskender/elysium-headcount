@@ -2,7 +2,7 @@
   "address": "0xA4375F8036bc4540962dD2E6b8222CA5C392DFCF",
   "symbol": "SHOMOD",
   "name": "SHOKUMODE",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,8 +14,8 @@
     "eoa_holders": 1626,
     "clone_wallets": 976,
     "largest_cluster": 107,
-    "cross_token_wallets": 1320,
-    "est_organic": 160,
+    "cross_token_wallets": 1321,
+    "est_organic": 159,
     "quality_pct": 9.8,
     "pool_share_pct": 66.8,
     "top_eoa_share_pct": 25.4,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 7710.18,
+    "market_cap_usd": 8245.42,
     "holders_fetched": 1628,
     "transfers_fetched": 1829
   },
@@ -149,6 +149,12 @@
       "date": "2026-12-08",
       "organic_share_pct": 9.8,
       "organic_holders": 160,
+      "reported_holders": 1628
+    },
+    {
+      "date": "2026-12-09",
+      "organic_share_pct": 9.8,
+      "organic_holders": 159,
       "reported_holders": 1628
     }
   ],

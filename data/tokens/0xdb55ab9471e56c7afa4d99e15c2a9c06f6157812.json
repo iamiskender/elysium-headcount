@@ -2,7 +2,7 @@
   "address": "0xdb55Ab9471E56C7afa4d99E15C2a9C06f6157812",
   "symbol": "AEL",
   "name": "3D Angel",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 1359,
     "clone_wallets": 844,
     "largest_cluster": 92,
-    "cross_token_wallets": 1230,
-    "est_organic": 65,
-    "quality_pct": 4.8,
+    "cross_token_wallets": 1233,
+    "est_organic": 64,
+    "quality_pct": 4.7,
     "pool_share_pct": 61.3,
     "top_eoa_share_pct": 30.9,
     "pool_buys_seen": 1363,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5155.28,
+    "market_cap_usd": 5513.16,
     "holders_fetched": 1361,
     "transfers_fetched": 1367
   },
@@ -149,6 +149,12 @@
       "date": "2026-12-08",
       "organic_share_pct": 4.8,
       "organic_holders": 65,
+      "reported_holders": 1361
+    },
+    {
+      "date": "2026-12-09",
+      "organic_share_pct": 4.7,
+      "organic_holders": 64,
       "reported_holders": 1361
     }
   ],

@@ -2,7 +2,7 @@
   "address": "0xA0a50B1ac6141320c9b42bDDaA467449e4CC3E30",
   "symbol": "WOLF",
   "name": "WOLFHYPE",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 20.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 2555.27,
+    "market_cap_usd": 2732.66,
     "holders_fetched": 693,
     "transfers_fetched": 749
   },
@@ -147,6 +147,12 @@
     },
     {
       "date": "2026-12-08",
+      "organic_share_pct": 1.6,
+      "organic_holders": 11,
+      "reported_holders": 693
+    },
+    {
+      "date": "2026-12-09",
       "organic_share_pct": 1.6,
       "organic_holders": 11,
       "reported_holders": 693

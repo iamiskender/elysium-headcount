@@ -2,7 +2,7 @@
   "address": "0x4C0Ba5e208734ACF8DdC127BE10E5DCA6F01cE92",
   "symbol": "EHUNT",
   "name": "ElyHunt",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "partial",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 9912,
     "clone_wallets": 7756,
     "largest_cluster": 639,
-    "cross_token_wallets": 2760,
+    "cross_token_wallets": 2761,
     "est_organic": 1198,
     "quality_pct": null,
     "pool_share_pct": 97.8,

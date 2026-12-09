@@ -2,7 +2,7 @@
   "address": "0x3dE0D16032A1b21Ac42D9032006e68088654616C",
   "symbol": "PHLOW",
   "name": "Hyperphlow",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 6251.28,
+    "market_cap_usd": 6685.25,
     "holders_fetched": 1258,
     "transfers_fetched": 1277
   },
@@ -183,6 +183,12 @@
     },
     {
       "date": "2026-12-08",
+      "organic_share_pct": 0.4,
+      "organic_holders": 5,
+      "reported_holders": 1258
+    },
+    {
+      "date": "2026-12-09",
       "organic_share_pct": 0.4,
       "organic_holders": 5,
       "reported_holders": 1258

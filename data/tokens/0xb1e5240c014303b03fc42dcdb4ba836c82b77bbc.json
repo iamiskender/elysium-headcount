@@ -2,10 +2,10 @@
   "address": "0xb1e5240C014303b03FC42Dcdb4bA836C82B77BbC",
   "symbol": "HOPE",
   "name": "HOPE",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
-    "family": "F14",
+    "family": "F15",
     "family_size": 2,
     "symbol": "HOPE",
     "name": "HOPE",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 66.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 9177.2,
+    "market_cap_usd": 9814.29,
     "holders_fetched": 422,
     "transfers_fetched": 879
   },
@@ -147,6 +147,12 @@
     },
     {
       "date": "2026-12-08",
+      "organic_share_pct": 1.4,
+      "organic_holders": 6,
+      "reported_holders": 422
+    },
+    {
+      "date": "2026-12-09",
       "organic_share_pct": 1.4,
       "organic_holders": 6,
       "reported_holders": 422

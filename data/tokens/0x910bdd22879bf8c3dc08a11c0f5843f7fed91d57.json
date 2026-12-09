@@ -2,7 +2,7 @@
   "address": "0x910BdD22879BF8C3dc08a11C0f5843f7feD91d57",
   "symbol": "TOMMY",
   "name": "mascot of ascend",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "F10",
@@ -14,9 +14,9 @@
     "eoa_holders": 540,
     "clone_wallets": 343,
     "largest_cluster": 169,
-    "cross_token_wallets": 399,
-    "est_organic": 119,
-    "quality_pct": 22.0,
+    "cross_token_wallets": 402,
+    "est_organic": 118,
+    "quality_pct": 21.9,
     "pool_share_pct": 42.0,
     "top_eoa_share_pct": 38.6,
     "pool_buys_seen": 1504,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 11340.83,
+    "market_cap_usd": 12128.12,
     "holders_fetched": 541,
     "transfers_fetched": 1591
   },
@@ -185,6 +185,12 @@
       "date": "2026-12-08",
       "organic_share_pct": 22.0,
       "organic_holders": 119,
+      "reported_holders": 541
+    },
+    {
+      "date": "2026-12-09",
+      "organic_share_pct": 21.9,
+      "organic_holders": 118,
       "reported_holders": 541
     }
   ],

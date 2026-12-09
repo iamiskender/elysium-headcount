@@ -2,7 +2,7 @@
   "address": "0x784C85b6b861E22A470064F440Ad854e424Ae495",
   "symbol": "Argo",
   "name": "Elysian Argo",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 37390.37,
+    "market_cap_usd": 39986.03,
     "holders_fetched": 1147,
     "transfers_fetched": 1160
   },
@@ -147,6 +147,12 @@
     },
     {
       "date": "2026-12-08",
+      "organic_share_pct": 1.2,
+      "organic_holders": 14,
+      "reported_holders": 1147
+    },
+    {
+      "date": "2026-12-09",
       "organic_share_pct": 1.2,
       "organic_holders": 14,
       "reported_holders": 1147

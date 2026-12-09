@@ -2,7 +2,7 @@
   "address": "0x0f467c037790b16177DcDb98ac165d726C6edB02",
   "symbol": "TST",
   "name": "TOAST",
-  "snapshot": "2026-12-08T20:15:21.415851+00:00",
+  "snapshot": "2026-12-09T22:34:23.133187+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 4599,
     "clone_wallets": 3579,
     "largest_cluster": 3140,
-    "cross_token_wallets": 3543,
-    "est_organic": 139,
-    "quality_pct": 3.0,
+    "cross_token_wallets": 3581,
+    "est_organic": 135,
+    "quality_pct": 2.9,
     "pool_share_pct": 67.0,
     "top_eoa_share_pct": 12.6,
     "pool_buys_seen": 1999,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 66.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 6199.53,
+    "market_cap_usd": 6629.9,
     "holders_fetched": 4601,
     "transfers_fetched": 2000
   },
@@ -149,6 +149,12 @@
       "date": "2026-12-08",
       "organic_share_pct": 3.0,
       "organic_holders": 139,
+      "reported_holders": 4601
+    },
+    {
+      "date": "2026-12-09",
+      "organic_share_pct": 2.9,
+      "organic_holders": 135,
       "reported_holders": 4601
     }
   ],
