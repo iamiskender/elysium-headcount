@@ -2,7 +2,7 @@
   "address": "0x27Aa83bfFF7B2540802270F499033dF6fa88567F",
   "symbol": "ICH",
   "name": "Ichihype",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 7401.92,
+    "market_cap_usd": 7194.51,
     "holders_fetched": 2905,
     "transfers_fetched": 2000
   },
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 35.9,
+      "organic_holders": 1042,
+      "reported_holders": 2905
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 35.9,
       "organic_holders": 1042,
       "reported_holders": 2905

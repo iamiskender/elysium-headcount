@@ -2,7 +2,7 @@
   "address": "0x74C00EE9f8c3fb2f2923f33823187FE5EC752f50",
   "symbol": "BTZN",
   "name": "Bitizens",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -22,11 +22,11 @@
     "pool_buys_seen": 318,
     "burst_6h_pct": 49.4,
     "ladder_pct": 17.3,
-    "buy_only_pct": 59.5,
+    "buy_only_pct": 58.9,
     "farm_sample_pct": 20.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.06,
-    "market_cap_usd": 141596.09,
+    "market_cap_usd": 137628.38,
     "holders_fetched": 837,
     "transfers_fetched": 2000
   },
@@ -153,6 +153,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 76.4,
+      "organic_holders": 634,
+      "reported_holders": 837
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 76.4,
       "organic_holders": 634,
       "reported_holders": 837

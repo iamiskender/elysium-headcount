@@ -2,7 +2,7 @@
   "address": "0x8f3C8d8fDf2356A53Ae1B9Fd2eD42495D5449AC0",
   "symbol": "CARB04",
   "name": "Orbit Carrot 04",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F8",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 20.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 2905.16,
+    "market_cap_usd": 2823.75,
     "holders_fetched": 1707,
     "transfers_fetched": 2000
   },
@@ -153,6 +153,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 0.8,
+      "organic_holders": 13,
+      "reported_holders": 1707
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 0.8,
       "organic_holders": 13,
       "reported_holders": 1707

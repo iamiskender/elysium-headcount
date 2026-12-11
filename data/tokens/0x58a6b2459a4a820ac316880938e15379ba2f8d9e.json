@@ -2,7 +2,7 @@
   "address": "0x58A6b2459a4A820AC316880938e15379Ba2f8d9e",
   "symbol": "SIERRA",
   "name": "JAVIER",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F12",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 73.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 44060.09,
+    "market_cap_usd": 42825.46,
     "holders_fetched": 6276,
     "transfers_fetched": 2000
   },
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 16.0,
+      "organic_holders": 1007,
+      "reported_holders": 6276
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 16.0,
       "organic_holders": 1007,
       "reported_holders": 6276

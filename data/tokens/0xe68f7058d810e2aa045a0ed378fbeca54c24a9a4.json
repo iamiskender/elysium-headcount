@@ -2,7 +2,7 @@
   "address": "0xe68F7058d810e2AA045a0Ed378FBeca54c24a9a4",
   "symbol": "aori",
   "name": "aori",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -153,6 +153,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 10.5,
+      "organic_holders": 16,
+      "reported_holders": 153
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 10.5,
       "organic_holders": 16,
       "reported_holders": 153

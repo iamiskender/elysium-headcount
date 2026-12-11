@@ -2,7 +2,7 @@
   "address": "0x854507eAD6d265DeB8fED2d7512A6A2024341F3b",
   "symbol": "F1X835",
   "name": "Farmer F1 F1X835",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F10",
@@ -153,6 +153,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 0.2,
+      "organic_holders": 1,
+      "reported_holders": 416
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 0.2,
       "organic_holders": 1,
       "reported_holders": 416

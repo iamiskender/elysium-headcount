@@ -2,7 +2,7 @@
   "address": "0xCC27867164961a8438A2be3d22bE2Df87b56F2C2",
   "symbol": "LEGENDREHAN",
   "name": "Alpha",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 461,
     "clone_wallets": 273,
     "largest_cluster": 93,
-    "cross_token_wallets": 409,
-    "est_organic": 25,
-    "quality_pct": 5.4,
+    "cross_token_wallets": 408,
+    "est_organic": 26,
+    "quality_pct": 5.6,
     "pool_share_pct": 89.9,
     "top_eoa_share_pct": 5.1,
     "pool_buys_seen": 491,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 13.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4105.29,
+    "market_cap_usd": 3990.26,
     "holders_fetched": 463,
     "transfers_fetched": 503
   },
@@ -155,6 +155,12 @@
       "date": "2026-12-09",
       "organic_share_pct": 5.4,
       "organic_holders": 25,
+      "reported_holders": 463
+    },
+    {
+      "date": "2026-12-11",
+      "organic_share_pct": 5.6,
+      "organic_holders": 26,
       "reported_holders": 463
     }
   ],

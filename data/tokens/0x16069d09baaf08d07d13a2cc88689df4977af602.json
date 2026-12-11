@@ -2,7 +2,7 @@
   "address": "0x16069d09BaAF08D07D13A2cc88689Df4977aF602",
   "symbol": "mirthmano",
   "name": "mirthmano",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -153,6 +153,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 6.2,
+      "organic_holders": 9,
+      "reported_holders": 147
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 6.2,
       "organic_holders": 9,
       "reported_holders": 147

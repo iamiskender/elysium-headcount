@@ -2,7 +2,7 @@
   "address": "0x655bBb9BF0418539349221FC091c01817B8e59f1",
   "symbol": "STRAT",
   "name": "STRAT",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -153,6 +153,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 11.0,
+      "organic_holders": 17,
+      "reported_holders": 156
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 11.0,
       "organic_holders": 17,
       "reported_holders": 156

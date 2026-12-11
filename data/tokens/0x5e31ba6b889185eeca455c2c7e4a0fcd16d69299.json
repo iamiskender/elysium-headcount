@@ -2,7 +2,7 @@
   "address": "0x5e31Ba6B889185eECa455C2C7E4A0fCd16D69299",
   "symbol": "MNC",
   "name": "MNC",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 521,
     "clone_wallets": 310,
     "largest_cluster": 33,
-    "cross_token_wallets": 450,
-    "est_organic": 47,
-    "quality_pct": 9.0,
+    "cross_token_wallets": 449,
+    "est_organic": 48,
+    "quality_pct": 9.2,
     "pool_share_pct": 95.1,
     "top_eoa_share_pct": 4.3,
     "pool_buys_seen": 526,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4068.5,
+    "market_cap_usd": 3954.49,
     "holders_fetched": 523,
     "transfers_fetched": 528
   },
@@ -155,6 +155,12 @@
       "date": "2026-12-09",
       "organic_share_pct": 9.0,
       "organic_holders": 47,
+      "reported_holders": 523
+    },
+    {
+      "date": "2026-12-11",
+      "organic_share_pct": 9.2,
+      "organic_holders": 48,
       "reported_holders": 523
     }
   ],

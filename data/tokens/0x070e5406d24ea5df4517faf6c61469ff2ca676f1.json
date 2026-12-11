@@ -2,7 +2,7 @@
   "address": "0x070e5406D24eA5df4517FAF6c61469ff2CA676f1",
   "symbol": "TCK",
   "name": "ticktock",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 60.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 8182.56,
+    "market_cap_usd": 7953.27,
     "holders_fetched": 4124,
     "transfers_fetched": 2000
   },
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 21.6,
+      "organic_holders": 890,
+      "reported_holders": 4124
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 21.6,
       "organic_holders": 890,
       "reported_holders": 4124

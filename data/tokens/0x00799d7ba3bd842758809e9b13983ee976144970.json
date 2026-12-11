@@ -2,7 +2,7 @@
   "address": "0x00799D7bA3bD842758809e9b13983Ee976144970",
   "symbol": "C15R",
   "name": "C15 Roadster",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 93.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 7047.76,
+    "market_cap_usd": 6850.27,
     "holders_fetched": 2647,
     "transfers_fetched": 2000
   },
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 35.5,
+      "organic_holders": 939,
+      "reported_holders": 2647
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 35.5,
       "organic_holders": 939,
       "reported_holders": 2647

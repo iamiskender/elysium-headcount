@@ -2,7 +2,7 @@
   "address": "0xE8d03B1e18C1BBf5fA516beFc3429971160a43bC",
   "symbol": "chanchanee",
   "name": "chanchanee",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -153,6 +153,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 7.9,
+      "organic_holders": 12,
+      "reported_holders": 153
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 7.9,
       "organic_holders": 12,
       "reported_holders": 153

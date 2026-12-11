@@ -2,7 +2,7 @@
   "address": "0x82C8d39B7841f8d4db270d243Ed90d48DD958888",
   "symbol": "KM",
   "name": "Kinetiq Morning",
-  "snapshot": "2026-12-09T22:34:23.133187+00:00",
+  "snapshot": "2026-12-11T00:08:30.490195+00:00",
   "latest": {
     "status": "ok",
     "family": "F7",
@@ -189,6 +189,12 @@
     },
     {
       "date": "2026-12-09",
+      "organic_share_pct": 2.1,
+      "organic_holders": 42,
+      "reported_holders": 2025
+    },
+    {
+      "date": "2026-12-11",
       "organic_share_pct": 2.1,
       "organic_holders": 42,
       "reported_holders": 2025
