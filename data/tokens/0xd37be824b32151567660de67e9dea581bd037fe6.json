@@ -2,7 +2,7 @@
   "address": "0xD37Be824B32151567660dE67E9dEa581Bd037Fe6",
   "symbol": "Poke",
   "name": "Poke",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 997,
     "clone_wallets": 799,
     "largest_cluster": 270,
-    "cross_token_wallets": 958,
+    "cross_token_wallets": 957,
     "est_organic": 29,
     "quality_pct": 2.9,
     "pool_share_pct": 4.5,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 13.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 1155713.55,
+    "market_cap_usd": 1099412.8,
     "holders_fetched": 998,
     "transfers_fetched": 1089
   },
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 2.9,
+      "organic_holders": 29,
+      "reported_holders": 998
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 2.9,
       "organic_holders": 29,
       "reported_holders": 998

@@ -2,7 +2,7 @@
   "address": "0xDb18514962929998D900968Cf0AC1d4681c80b20",
   "symbol": "JELLYJELLY",
   "name": "geleia",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 26.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 175615.14,
+    "market_cap_usd": 167060.02,
     "holders_fetched": 2284,
     "transfers_fetched": 2000
   },
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 1.6,
+      "organic_holders": 36,
+      "reported_holders": 2284
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 1.6,
       "organic_holders": 36,
       "reported_holders": 2284

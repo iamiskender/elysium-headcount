@@ -2,7 +2,7 @@
   "address": "0x01c90bceD829cC4c7D66dDCDA905b8c012348888",
   "symbol": "CHNZY",
   "name": "Chainzy",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,8 +14,8 @@
     "eoa_holders": 2816,
     "clone_wallets": 973,
     "largest_cluster": 792,
-    "cross_token_wallets": 2325,
-    "est_organic": 471,
+    "cross_token_wallets": 2326,
+    "est_organic": 470,
     "quality_pct": 16.7,
     "pool_share_pct": 3.9,
     "top_eoa_share_pct": 24.2,
@@ -203,6 +203,12 @@
       "date": "2026-12-11",
       "organic_share_pct": 16.7,
       "organic_holders": 471,
+      "reported_holders": 2817
+    },
+    {
+      "date": "2026-12-12",
+      "organic_share_pct": 16.7,
+      "organic_holders": 470,
       "reported_holders": 2817
     }
   ],

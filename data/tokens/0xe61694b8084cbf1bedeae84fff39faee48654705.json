@@ -2,7 +2,7 @@
   "address": "0xe61694B8084cbF1BeDEAE84fff39fAEe48654705",
   "symbol": "SKHYx",
   "name": "SK hynix",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 5.7,
+      "organic_holders": 8,
+      "reported_holders": 142
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 5.7,
       "organic_holders": 8,
       "reported_holders": 142

@@ -2,7 +2,7 @@
   "address": "0xf82800D0c4846289B1A580600f8D9cB4e7101FCd",
   "symbol": "GRIND",
   "name": "Grind",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 13.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 3730.84,
+    "market_cap_usd": 3547.59,
     "holders_fetched": 504,
     "transfers_fetched": 1119
   },
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 7.8,
+      "organic_holders": 39,
+      "reported_holders": 504
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 7.8,
       "organic_holders": 39,
       "reported_holders": 504

@@ -2,7 +2,7 @@
   "address": "0x734600010f49981FdfC7128229CB5CfB528B8888",
   "symbol": "ELYECO",
   "name": "ElysiumEco",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F7",
@@ -195,6 +195,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 2.0,
+      "organic_holders": 39,
+      "reported_holders": 1988
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 2.0,
       "organic_holders": 39,
       "reported_holders": 1988

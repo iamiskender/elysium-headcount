@@ -2,7 +2,7 @@
   "address": "0xdEE58DDe8fd0Dce61837E24b0B53E130b6CaF9CF",
   "symbol": "SENDU",
   "name": "sendu",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 1650,
     "clone_wallets": 1010,
     "largest_cluster": 186,
-    "cross_token_wallets": 1501,
-    "est_organic": 67,
-    "quality_pct": 4.1,
+    "cross_token_wallets": 1498,
+    "est_organic": 70,
+    "quality_pct": 4.2,
     "pool_share_pct": 55.1,
     "top_eoa_share_pct": 39.1,
     "pool_buys_seen": 1744,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 20.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 11779.06,
+    "market_cap_usd": 11205.24,
     "holders_fetched": 1652,
     "transfers_fetched": 1752
   },
@@ -161,6 +161,12 @@
       "date": "2026-12-11",
       "organic_share_pct": 4.1,
       "organic_holders": 67,
+      "reported_holders": 1652
+    },
+    {
+      "date": "2026-12-12",
+      "organic_share_pct": 4.2,
+      "organic_holders": 70,
       "reported_holders": 1652
     }
   ],

@@ -2,7 +2,7 @@
   "address": "0x0810419628A832B08D70B3a2337918E16C180Aaf",
   "symbol": "GAGA",
   "name": "GAGA BULLISH COIN",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 6.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4271.44,
+    "market_cap_usd": 4061.64,
     "holders_fetched": 2011,
     "transfers_fetched": 2000
   },
@@ -195,6 +195,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 0.3,
+      "organic_holders": 6,
+      "reported_holders": 2011
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 0.3,
       "organic_holders": 6,
       "reported_holders": 2011

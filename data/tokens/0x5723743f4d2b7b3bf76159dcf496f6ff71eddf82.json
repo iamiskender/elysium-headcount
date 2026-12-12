@@ -2,7 +2,7 @@
   "address": "0x5723743F4d2B7b3BF76159dCf496f6FF71eDdF82",
   "symbol": "Lockgate",
   "name": "Lockgate",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 11.9,
+      "organic_holders": 19,
+      "reported_holders": 161
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 11.9,
       "organic_holders": 19,
       "reported_holders": 161

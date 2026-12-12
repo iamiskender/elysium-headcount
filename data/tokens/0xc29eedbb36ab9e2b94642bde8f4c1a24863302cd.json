@@ -2,7 +2,7 @@
   "address": "0xc29EedbB36aB9E2B94642BDe8f4C1a24863302cD",
   "symbol": "CHAMELEON",
   "name": "CHAMELEON",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -15,8 +15,8 @@
     "clone_wallets": 1152,
     "largest_cluster": 483,
     "cross_token_wallets": 1824,
-    "est_organic": 991,
-    "quality_pct": 35.1,
+    "est_organic": 990,
+    "quality_pct": 35.0,
     "pool_share_pct": 86.3,
     "top_eoa_share_pct": 1.1,
     "pool_buys_seen": 1154,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 6984.55,
+    "market_cap_usd": 6641.49,
     "holders_fetched": 2827,
     "transfers_fetched": 2000
   },
@@ -173,6 +173,12 @@
       "date": "2026-12-11",
       "organic_share_pct": 35.1,
       "organic_holders": 991,
+      "reported_holders": 2827
+    },
+    {
+      "date": "2026-12-12",
+      "organic_share_pct": 35.0,
+      "organic_holders": 990,
       "reported_holders": 2827
     }
   ],

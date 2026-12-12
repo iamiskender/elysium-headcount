@@ -2,7 +2,7 @@
   "address": "0x4c6F7543BF9094f7a6f9958F2E7e60F7f256BA02",
   "symbol": "STIO_BIGGY",
   "name": "@stio_biggy",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F5",
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 0.2,
+      "organic_holders": 6,
+      "reported_holders": 3166
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 0.2,
       "organic_holders": 6,
       "reported_holders": 3166

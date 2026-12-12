@@ -2,7 +2,7 @@
   "address": "0x12450aF7D7DaEB49B669Eb16E9a4604F07404de7",
   "symbol": "Kiki",
   "name": "Kiki",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 9.9,
+      "organic_holders": 15,
+      "reported_holders": 152
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 9.9,
       "organic_holders": 15,
       "reported_holders": 152

@@ -2,7 +2,7 @@
   "address": "0x329258F5C9DF324f5A936ffEB25893e85053Ea55",
   "symbol": "Drop",
   "name": "Drop",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 7.0,
+      "organic_holders": 10,
+      "reported_holders": 144
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 7.0,
       "organic_holders": 10,
       "reported_holders": 144

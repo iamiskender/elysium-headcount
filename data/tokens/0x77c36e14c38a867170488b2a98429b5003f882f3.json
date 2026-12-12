@@ -2,7 +2,7 @@
   "address": "0x77c36E14C38A867170488b2a98429b5003f882F3",
   "symbol": "MilkyWay",
   "name": "MilkyWay",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 7.4,
+      "organic_holders": 11,
+      "reported_holders": 149
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 7.4,
       "organic_holders": 11,
       "reported_holders": 149

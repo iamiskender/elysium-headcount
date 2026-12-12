@@ -2,7 +2,7 @@
   "address": "0x6d71C2ac107062258990ef01D0Ee8Cc18135F73B",
   "symbol": "BLOB",
   "name": "BLOBOB",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 73.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 2656.21,
+    "market_cap_usd": 2525.74,
     "holders_fetched": 288,
     "transfers_fetched": 289
   },
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 2.8,
+      "organic_holders": 8,
+      "reported_holders": 288
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 2.8,
       "organic_holders": 8,
       "reported_holders": 288

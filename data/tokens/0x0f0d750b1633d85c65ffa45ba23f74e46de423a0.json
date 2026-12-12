@@ -2,7 +2,7 @@
   "address": "0x0F0D750B1633d85C65fFA45bA23F74E46De423A0",
   "symbol": "Devilfish",
   "name": "Devilfish",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 8.1,
+      "organic_holders": 12,
+      "reported_holders": 149
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 8.1,
       "organic_holders": 12,
       "reported_holders": 149

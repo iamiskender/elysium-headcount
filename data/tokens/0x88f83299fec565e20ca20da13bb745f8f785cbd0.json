@@ -2,7 +2,7 @@
   "address": "0x88f83299FEc565e20ca20DA13bB745F8f785cBd0",
   "symbol": "2555",
   "name": "HYPURR2555",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 8151.09,
+    "market_cap_usd": 7750.73,
     "holders_fetched": 1270,
     "transfers_fetched": 1356
   },
@@ -201,6 +201,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 1.3,
+      "organic_holders": 16,
+      "reported_holders": 1270
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 1.3,
       "organic_holders": 16,
       "reported_holders": 1270

@@ -2,7 +2,7 @@
   "address": "0x20dB2acb5A8575604078b5815e95f3e126272025",
   "symbol": "HRMS",
   "name": "hermes",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F5",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 93.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 40962.4,
+    "market_cap_usd": 38966.91,
     "holders_fetched": 2454,
     "transfers_fetched": 2000
   },
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 5.3,
+      "organic_holders": 131,
+      "reported_holders": 2454
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 5.3,
       "organic_holders": 131,
       "reported_holders": 2454

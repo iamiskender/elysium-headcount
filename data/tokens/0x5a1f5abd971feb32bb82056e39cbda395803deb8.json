@@ -2,7 +2,7 @@
   "address": "0x5A1F5ABD971Feb32bB82056e39cbDA395803DeB8",
   "symbol": "Celestia",
   "name": "Celestia",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 8.7,
+      "organic_holders": 13,
+      "reported_holders": 150
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 8.7,
       "organic_holders": 13,
       "reported_holders": 150

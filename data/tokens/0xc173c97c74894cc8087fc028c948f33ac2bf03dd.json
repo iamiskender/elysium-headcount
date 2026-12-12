@@ -2,11 +2,11 @@
   "address": "0xc173C97C74894Cc8087fc028c948f33AC2bf03DD",
   "symbol": "DOGE",
   "name": "dogecoin",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F9",
-    "family_size": 6,
+    "family_size": 7,
     "symbol": "DOGE",
     "name": "dogecoin",
     "address": "0xc173C97C74894Cc8087fc028c948f33AC2bf03DD",
@@ -14,9 +14,9 @@
     "eoa_holders": 235,
     "clone_wallets": 125,
     "largest_cluster": 29,
-    "cross_token_wallets": 174,
-    "est_organic": 31,
-    "quality_pct": 13.2,
+    "cross_token_wallets": 184,
+    "est_organic": 21,
+    "quality_pct": 8.9,
     "pool_share_pct": 89.4,
     "top_eoa_share_pct": 9.8,
     "pool_buys_seen": 1997,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 6156.82,
+    "market_cap_usd": 5854.41,
     "holders_fetched": 236,
     "transfers_fetched": 2000
   },
@@ -173,6 +173,12 @@
       "date": "2026-12-11",
       "organic_share_pct": 13.2,
       "organic_holders": 31,
+      "reported_holders": 236
+    },
+    {
+      "date": "2026-12-12",
+      "organic_share_pct": 8.9,
+      "organic_holders": 21,
       "reported_holders": 236
     }
   ],

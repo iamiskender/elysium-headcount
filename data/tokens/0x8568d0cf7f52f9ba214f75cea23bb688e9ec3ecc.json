@@ -2,7 +2,7 @@
   "address": "0x8568D0Cf7f52f9ba214f75cEA23BB688e9Ec3Ecc",
   "symbol": "EM",
   "name": "ElyMfers",
-  "snapshot": "2026-12-11T00:08:30.490195+00:00",
+  "snapshot": "2026-12-12T01:24:54.561745+00:00",
   "latest": {
     "status": "ok",
     "family": "F8",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 2899.31,
+    "market_cap_usd": 2756.9,
     "holders_fetched": 1756,
     "transfers_fetched": 2000
   },
@@ -159,6 +159,12 @@
     },
     {
       "date": "2026-12-11",
+      "organic_share_pct": 0.7,
+      "organic_holders": 13,
+      "reported_holders": 1756
+    },
+    {
+      "date": "2026-12-12",
       "organic_share_pct": 0.7,
       "organic_holders": 13,
       "reported_holders": 1756
