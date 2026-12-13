@@ -2,7 +2,7 @@
   "address": "0x4C839015D58e9D8936a68c0E6f1d87a718D4160D",
   "symbol": "BIRDS",
   "name": "BIRDS",
-  "snapshot": "2026-12-12T01:24:54.561745+00:00",
+  "snapshot": "2026-12-13T00:02:00.372341+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -14,9 +14,9 @@
     "eoa_holders": 2396,
     "clone_wallets": 744,
     "largest_cluster": 570,
-    "cross_token_wallets": 1381,
-    "est_organic": 1011,
-    "quality_pct": 42.2,
+    "cross_token_wallets": 1371,
+    "est_organic": 1021,
+    "quality_pct": 42.6,
     "pool_share_pct": 69.3,
     "top_eoa_share_pct": 21.0,
     "pool_buys_seen": 1315,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 15637.52,
+    "market_cap_usd": 15846.84,
     "holders_fetched": 2397,
     "transfers_fetched": 2000
   },
@@ -179,6 +179,12 @@
       "date": "2026-12-12",
       "organic_share_pct": 42.2,
       "organic_holders": 1011,
+      "reported_holders": 2397
+    },
+    {
+      "date": "2026-12-13",
+      "organic_share_pct": 42.6,
+      "organic_holders": 1021,
       "reported_holders": 2397
     }
   ],

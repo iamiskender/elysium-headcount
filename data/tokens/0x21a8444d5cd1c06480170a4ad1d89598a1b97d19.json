@@ -2,11 +2,11 @@
   "address": "0x21A8444D5cD1c06480170a4aD1d89598A1b97D19",
   "symbol": "KHOLD",
   "name": "KINETIQ HOLDER",
-  "snapshot": "2026-12-12T01:24:54.561745+00:00",
+  "snapshot": "2026-12-13T00:02:00.372341+00:00",
   "latest": {
     "status": "ok",
     "family": "F9",
-    "family_size": 7,
+    "family_size": 6,
     "symbol": "KHOLD",
     "name": "KINETIQ HOLDER",
     "address": "0x21A8444D5cD1c06480170a4aD1d89598A1b97D19",
@@ -14,9 +14,9 @@
     "eoa_holders": 189,
     "clone_wallets": 117,
     "largest_cluster": 20,
-    "cross_token_wallets": 179,
-    "est_organic": 10,
-    "quality_pct": 5.3,
+    "cross_token_wallets": 169,
+    "est_organic": 18,
+    "quality_pct": 9.5,
     "pool_share_pct": 91.8,
     "top_eoa_share_pct": 7.4,
     "pool_buys_seen": 2000,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5086.51,
+    "market_cap_usd": 5156.78,
     "holders_fetched": 190,
     "transfers_fetched": 2000
   },
@@ -173,6 +173,12 @@
       "date": "2026-12-12",
       "organic_share_pct": 5.3,
       "organic_holders": 10,
+      "reported_holders": 190
+    },
+    {
+      "date": "2026-12-13",
+      "organic_share_pct": 9.5,
+      "organic_holders": 18,
       "reported_holders": 190
     }
   ],

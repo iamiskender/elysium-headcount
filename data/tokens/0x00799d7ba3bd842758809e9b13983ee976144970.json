@@ -2,7 +2,7 @@
   "address": "0x00799D7bA3bD842758809e9b13983Ee976144970",
   "symbol": "C15R",
   "name": "C15 Roadster",
-  "snapshot": "2026-12-12T01:24:54.561745+00:00",
+  "snapshot": "2026-12-13T00:02:00.372341+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -14,9 +14,9 @@
     "eoa_holders": 2646,
     "clone_wallets": 1199,
     "largest_cluster": 566,
-    "cross_token_wallets": 1698,
-    "est_organic": 940,
-    "quality_pct": 35.5,
+    "cross_token_wallets": 1688,
+    "est_organic": 950,
+    "quality_pct": 35.9,
     "pool_share_pct": 86.8,
     "top_eoa_share_pct": 0.6,
     "pool_buys_seen": 1209,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 93.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 6513.8,
+    "market_cap_usd": 6603.79,
     "holders_fetched": 2647,
     "transfers_fetched": 2000
   },
@@ -179,6 +179,12 @@
       "date": "2026-12-12",
       "organic_share_pct": 35.5,
       "organic_holders": 940,
+      "reported_holders": 2647
+    },
+    {
+      "date": "2026-12-13",
+      "organic_share_pct": 35.9,
+      "organic_holders": 950,
       "reported_holders": 2647
     }
   ],

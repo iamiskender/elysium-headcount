@@ -2,7 +2,7 @@
   "address": "0x731a5189A862a9568e4eAdf91CE3f8F85a910e4F",
   "symbol": "TSLAx",
   "name": "Tesla",
-  "snapshot": "2026-12-12T01:24:54.561745+00:00",
+  "snapshot": "2026-12-13T00:02:00.372341+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-12",
+      "organic_share_pct": 3.5,
+      "organic_holders": 5,
+      "reported_holders": 142
+    },
+    {
+      "date": "2026-12-13",
       "organic_share_pct": 3.5,
       "organic_holders": 5,
       "reported_holders": 142

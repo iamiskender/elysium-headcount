@@ -1,12 +1,12 @@
 {
-  "snapshot": "2026-12-12T01:24:54.561745+00:00",
+  "snapshot": "2026-12-13T00:02:00.372341+00:00",
   "totals": {
-    "tokens": 480,
-    "raw": 422345,
-    "eoa": 421718,
-    "organic": 48800
+    "tokens": 479,
+    "raw": 422152,
+    "eoa": 421527,
+    "organic": 48969
   },
-  "days_recorded": 30,
+  "days_recorded": 31,
   "tokens": [
     {
       "address": "0x5a5F20682B20A06aD81e840c85773Ea823624637",
@@ -348,14 +348,14 @@
       "address": "0x4C839015D58e9D8936a68c0E6f1d87a718D4160D",
       "symbol": "BIRDS",
       "status": "ok",
-      "organic_share_pct": 42.2,
+      "organic_share_pct": 42.6,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x4c839015d58e9d8936a68c0e6f1d87a718d4160d.json"
     },
     {
       "address": "0xCF81F8c46cA5fa52b91c65BfE36CbB6F172c8888",
       "symbol": "BLCOKY",
       "status": "ok",
-      "organic_share_pct": 2.2,
+      "organic_share_pct": 2.3,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0xcf81f8c46ca5fa52b91c65bfe36cbb6f172c8888.json"
     },
     {
@@ -495,7 +495,7 @@
       "address": "0x00799D7bA3bD842758809e9b13983Ee976144970",
       "symbol": "C15R",
       "status": "ok",
-      "organic_share_pct": 35.5,
+      "organic_share_pct": 35.9,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x00799d7ba3bd842758809e9b13983ee976144970.json"
     },
     {
@@ -586,7 +586,7 @@
       "address": "0xc29EedbB36aB9E2B94642BDe8f4C1a24863302cD",
       "symbol": "CHAMELEON",
       "status": "ok",
-      "organic_share_pct": 35.0,
+      "organic_share_pct": 35.4,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0xc29eedbb36ab9e2b94642bde8f4c1a24863302cd.json"
     },
     {
@@ -635,7 +635,7 @@
       "address": "0x1ebF81cf589f21f7D09d068826c35E4450959559",
       "symbol": "CHOCOBO",
       "status": "ok",
-      "organic_share_pct": 5.7,
+      "organic_share_pct": 9.4,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x1ebf81cf589f21f7d09d068826c35e4450959559.json"
     },
     {
@@ -817,7 +817,7 @@
       "address": "0xc173C97C74894Cc8087fc028c948f33AC2bf03DD",
       "symbol": "DOGE",
       "status": "ok",
-      "organic_share_pct": 8.9,
+      "organic_share_pct": 13.2,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0xc173c97c74894cc8087fc028c948f33ac2bf03dd.json"
     },
     {
@@ -852,14 +852,14 @@
       "address": "0x759e7030377CB68AB4B221b2A70067eEe3b8213d",
       "symbol": "DONPEPE",
       "status": "ok",
-      "organic_share_pct": 25.7,
+      "organic_share_pct": 25.9,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x759e7030377cb68ab4b221b2a70067eee3b8213d.json"
     },
     {
       "address": "0x20Fe685c8d0966510Caf0d16156057B5CF6b54a3",
       "symbol": "DORAEMON",
       "status": "ok",
-      "organic_share_pct": 8.2,
+      "organic_share_pct": 10.2,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x20fe685c8d0966510caf0d16156057b5cf6b54a3.json"
     },
     {
@@ -992,7 +992,7 @@
       "address": "0x9C4612B3aE10Ec9A41aa79323FE7d7D3C1Df25fA",
       "symbol": "EHYPE",
       "status": "ok",
-      "organic_share_pct": 4.7,
+      "organic_share_pct": 9.8,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x9c4612b3ae10ec9a41aa79323fe7d7d3c1df25fa.json"
     },
     {
@@ -1055,7 +1055,7 @@
       "address": "0x77677Ecd3D1712a5D2B0789Ee7EC67A56c1f8888",
       "symbol": "ELYCAT",
       "status": "ok",
-      "organic_share_pct": 2.3,
+      "organic_share_pct": 2.4,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x77677ecd3d1712a5d2b0789ee7ec67a56c1f8888.json"
     },
     {
@@ -1202,7 +1202,7 @@
       "address": "0x35A0893b7B2cDdd04F9eFc9F3B9faa949aA79Cf0",
       "symbol": "FEO",
       "status": "ok",
-      "organic_share_pct": 24.4,
+      "organic_share_pct": 24.6,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x35a0893b7b2cddd04f9efc9f3b9faa949aa79cf0.json"
     },
     {
@@ -1657,14 +1657,14 @@
       "address": "0x6dfBB7771e793ae2773f06592Ee2754447E0D7C1",
       "symbol": "HYPERBART",
       "status": "ok",
-      "organic_share_pct": 6.7,
+      "organic_share_pct": 11.8,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x6dfbb7771e793ae2773f06592ee2754447e0d7c1.json"
     },
     {
       "address": "0x852E7b5d4903f53b6E489102BC40cA5f486913ba",
       "symbol": "HYPERLISA",
       "status": "ok",
-      "organic_share_pct": 17.6,
+      "organic_share_pct": 20.4,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x852e7b5d4903f53b6e489102bc40ca5f486913ba.json"
     },
     {
@@ -1678,7 +1678,7 @@
       "address": "0x27Aa83bfFF7B2540802270F499033dF6fa88567F",
       "symbol": "ICH",
       "status": "ok",
-      "organic_share_pct": 35.9,
+      "organic_share_pct": 36.2,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x27aa83bfff7b2540802270f499033df6fa88567f.json"
     },
     {
@@ -1832,7 +1832,7 @@
       "address": "0x21A8444D5cD1c06480170a4aD1d89598A1b97D19",
       "symbol": "KHOLD",
       "status": "ok",
-      "organic_share_pct": 5.3,
+      "organic_share_pct": 9.5,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x21a8444d5cd1c06480170a4ad1d89598a1b97d19.json"
     },
     {
@@ -2420,7 +2420,7 @@
       "address": "0x1A263a7618D1DA4Cacfb1D81C257363B4DFdDeCe",
       "symbol": "ORIOB",
       "status": "ok",
-      "organic_share_pct": 0.6,
+      "organic_share_pct": 0.7,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x1a263a7618d1da4cacfb1d81c257363b4dfddece.json"
     },
     {
@@ -2581,7 +2581,7 @@
       "address": "0x9f984242236F8BA50dfee9Cf9C277d148cC8e77D",
       "symbol": "PPM",
       "status": "ok",
-      "organic_share_pct": 7.3,
+      "organic_share_pct": 9.7,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x9f984242236f8ba50dfee9cf9c277d148cc8e77d.json"
     },
     {
@@ -2604,13 +2604,6 @@
       "status": "ok",
       "organic_share_pct": 4.8,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x272e249e2f2ec4f6be5bc936c5000b65f309dd22.json"
-    },
-    {
-      "address": "0xAa1a049b8ebB2d0ce3bcB415e9A9563376680999",
-      "symbol": "PSCHEZ",
-      "status": "ok",
-      "organic_share_pct": 3.1,
-      "url": "https://elysium-headcount.vercel.app/data/tokens/0xaa1a049b8ebb2d0ce3bcb415e9a9563376680999.json"
     },
     {
       "address": "0x8f550027cA1B5b45cB01Aa9d5d172166a275Ddba",
@@ -3169,7 +3162,7 @@
       "address": "0x3724d4d48336ed56B5829902d56cB00da478E877",
       "symbol": "TRA",
       "status": "ok",
-      "organic_share_pct": 29.8,
+      "organic_share_pct": 30.2,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x3724d4d48336ed56b5829902d56cb00da478e877.json"
     },
     {
@@ -3183,7 +3176,7 @@
       "address": "0x1E7A0b240e460FB8373Ce1a801A96d0A01A647dE",
       "symbol": "TRUMP",
       "status": "ok",
-      "organic_share_pct": 2.0,
+      "organic_share_pct": 2.7,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x1e7a0b240e460fb8373ce1a801a96d0a01a647de.json"
     },
     {
@@ -3197,7 +3190,7 @@
       "address": "0xD123B9e4a8c0Ea570e8d7bfdCc9C78F8483c8888",
       "symbol": "TRUSTME",
       "status": "ok",
-      "organic_share_pct": 2.6,
+      "organic_share_pct": 2.7,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0xd123b9e4a8c0ea570e8d7bfdcc9c78f8483c8888.json"
     },
     {
@@ -3316,7 +3309,7 @@
       "address": "0x302EF51665Cc17282BC67eC688A3a6652023561a",
       "symbol": "WFELY",
       "status": "ok",
-      "organic_share_pct": 26.6,
+      "organic_share_pct": 26.9,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x302ef51665cc17282bc67ec688a3a6652023561a.json"
     },
     {

@@ -2,7 +2,7 @@
   "address": "0x7BD2C32aE1e2B5eAac5680093FdDB58b4bE215bD",
   "symbol": "Xeris",
   "name": "Xeris",
-  "snapshot": "2026-12-12T01:24:54.561745+00:00",
+  "snapshot": "2026-12-13T00:02:00.372341+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -165,6 +165,12 @@
     },
     {
       "date": "2026-12-12",
+      "organic_share_pct": 8.7,
+      "organic_holders": 13,
+      "reported_holders": 150
+    },
+    {
+      "date": "2026-12-13",
       "organic_share_pct": 8.7,
       "organic_holders": 13,
       "reported_holders": 150
