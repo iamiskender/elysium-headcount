@@ -2,7 +2,7 @@
   "address": "0x13332d75Ce78358A60Bc31E99f1e26d1a433d006",
   "symbol": "MONALYSIUM",
   "name": "monalysium",
-  "snapshot": "2026-12-13T00:02:00.372341+00:00",
+  "snapshot": "2026-12-13T23:32:07.518986+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 24446.82,
+    "market_cap_usd": 25404.67,
     "holders_fetched": 1265,
     "transfers_fetched": 2000
   },

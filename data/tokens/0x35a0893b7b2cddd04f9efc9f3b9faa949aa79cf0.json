@@ -2,7 +2,7 @@
   "address": "0x35A0893b7B2cDdd04F9eFc9F3B9faa949aA79Cf0",
   "symbol": "FEO",
   "name": "ELFEO",
-  "snapshot": "2026-12-13T00:02:00.372341+00:00",
+  "snapshot": "2026-12-13T23:32:07.518986+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 53.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 17284.87,
+    "market_cap_usd": 17962.11,
     "holders_fetched": 3888,
     "transfers_fetched": 2000
   },

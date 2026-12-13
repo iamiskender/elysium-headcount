@@ -2,7 +2,7 @@
   "address": "0x33fed3D3FB48aCaaa77fD272eecA534Bd1bEB664",
   "symbol": "JBTO",
   "name": "JABATO",
-  "snapshot": "2026-12-13T00:02:00.372341+00:00",
+  "snapshot": "2026-12-13T23:32:07.518986+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 86.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4981.11,
+    "market_cap_usd": 5176.28,
     "holders_fetched": 807,
     "transfers_fetched": 814
   },

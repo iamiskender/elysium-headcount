@@ -2,7 +2,7 @@
   "address": "0x2D1CAFA3751cAAe3F5a08878D921bD1636cDf9DA",
   "symbol": "wut",
   "name": "wht",
-  "snapshot": "2026-12-13T00:02:00.372341+00:00",
+  "snapshot": "2026-12-13T23:32:07.518986+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 24029.8,
+    "market_cap_usd": 24971.31,
     "holders_fetched": 4872,
     "transfers_fetched": 2000
   },

@@ -2,7 +2,7 @@
   "address": "0x321CCD0f1c8Bb743625dF4CdB0DDA60820079265",
   "symbol": "BLOB",
   "name": "The blob",
-  "snapshot": "2026-12-13T00:02:00.372341+00:00",
+  "snapshot": "2026-12-13T23:32:07.518986+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 6.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 44198.97,
+    "market_cap_usd": 45930.72,
     "holders_fetched": 2256,
     "transfers_fetched": 2000
   },

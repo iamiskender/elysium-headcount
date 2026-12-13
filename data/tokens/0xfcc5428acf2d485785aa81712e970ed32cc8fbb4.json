@@ -2,7 +2,7 @@
   "address": "0xFcc5428AcF2d485785Aa81712e970ed32CC8FBB4",
   "symbol": "fBE",
   "name": "Fluffy Bat Egg",
-  "snapshot": "2026-12-13T00:02:00.372341+00:00",
+  "snapshot": "2026-12-13T23:32:07.518986+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 86.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 3321.03,
+    "market_cap_usd": 3451.15,
     "holders_fetched": 271,
     "transfers_fetched": 291
   },
