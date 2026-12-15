@@ -2,7 +2,7 @@
   "address": "0x57bff2a7f1D3f9716C71E3c12927a7Ae141DCA98",
   "symbol": "HPM",
   "name": "HyperMount",
-  "snapshot": "2026-12-13T23:32:07.518986+00:00",
+  "snapshot": "2026-12-15T01:06:55.668443+00:00",
   "latest": {
     "status": "ok",
     "family": "F6",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 20.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 150402.92,
+    "market_cap_usd": 151794.3,
     "holders_fetched": 2572,
     "transfers_fetched": 2000
   },
@@ -171,6 +171,12 @@
     },
     {
       "date": "2026-12-13",
+      "organic_share_pct": 2.7,
+      "organic_holders": 70,
+      "reported_holders": 2572
+    },
+    {
+      "date": "2026-12-15",
       "organic_share_pct": 2.7,
       "organic_holders": 70,
       "reported_holders": 2572

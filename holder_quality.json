@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T23:32:07.518986+00:00",
+    "generated_at": "2026-12-15T01:06:55.668443+00:00",
     "api": "https://testnet-api.elysium.kinetiq.xyz/api/v2",
     "params": {
       "min_holders": 100,
@@ -4099,7 +4099,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3649.66,
+      "market_cap_usd": 3683.42,
       "holders_fetched": 599,
       "transfers_fetched": 2000
     },
@@ -4126,7 +4126,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 11809.37,
+      "market_cap_usd": 11918.62,
       "holders_fetched": 541,
       "transfers_fetched": 1591
     },
@@ -4153,7 +4153,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6747.1,
+      "market_cap_usd": 6809.52,
       "holders_fetched": 501,
       "transfers_fetched": 1082
     },
@@ -4234,7 +4234,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4548.05,
+      "market_cap_usd": 4590.12,
       "holders_fetched": 298,
       "transfers_fetched": 808
     },
@@ -4261,7 +4261,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4086.33,
+      "market_cap_usd": 4124.13,
       "holders_fetched": 290,
       "transfers_fetched": 599
     },
@@ -4288,7 +4288,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7915.6,
+      "market_cap_usd": 7988.83,
       "holders_fetched": 280,
       "transfers_fetched": 435
     },
@@ -4315,7 +4315,7 @@
       "farm_sample_pct": 73.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 42902.11,
+      "market_cap_usd": 43299.0,
       "holders_fetched": 6276,
       "transfers_fetched": 2000
     },
@@ -4342,7 +4342,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 143764.39,
+      "market_cap_usd": 145094.36,
       "holders_fetched": 5169,
       "transfers_fetched": 2000
     },
@@ -4423,7 +4423,7 @@
       "farm_sample_pct": 73.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 13364.24,
+      "market_cap_usd": 13487.87,
       "holders_fetched": 679,
       "transfers_fetched": 1917
     },
@@ -4450,7 +4450,7 @@
       "farm_sample_pct": 66.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 9556.35,
+      "market_cap_usd": 9644.76,
       "holders_fetched": 422,
       "transfers_fetched": 879
     },
@@ -4477,7 +4477,7 @@
       "farm_sample_pct": 80.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 10314.69,
+      "market_cap_usd": 10410.11,
       "holders_fetched": 676,
       "transfers_fetched": 1928
     },
@@ -4504,7 +4504,7 @@
       "farm_sample_pct": 80.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 12268.6,
+      "market_cap_usd": 12382.1,
       "holders_fetched": 667,
       "transfers_fetched": 1774
     },
@@ -4531,7 +4531,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4325.42,
+      "market_cap_usd": 4365.44,
       "holders_fetched": 442,
       "transfers_fetched": 2000
     },
@@ -4558,7 +4558,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4072.73,
+      "market_cap_usd": 4110.41,
       "holders_fetched": 423,
       "transfers_fetched": 2000
     },
@@ -4585,7 +4585,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 175929.46,
+      "market_cap_usd": 177556.99,
       "holders_fetched": 2284,
       "transfers_fetched": 2000
     },
@@ -4612,7 +4612,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 45930.72,
+      "market_cap_usd": 46355.63,
       "holders_fetched": 2256,
       "transfers_fetched": 2000
     },
@@ -4639,7 +4639,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 99830.28,
+      "market_cap_usd": 100753.81,
       "holders_fetched": 2158,
       "transfers_fetched": 2000
     },
@@ -4666,7 +4666,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4279.09,
+      "market_cap_usd": 4318.68,
       "holders_fetched": 2011,
       "transfers_fetched": 2000
     },
@@ -4693,7 +4693,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6007.26,
+      "market_cap_usd": 6062.83,
       "holders_fetched": 1457,
       "transfers_fetched": 2000
     },
@@ -4720,7 +4720,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 11168.76,
+      "market_cap_usd": 11272.08,
       "holders_fetched": 1403,
       "transfers_fetched": 2000
     },
@@ -4747,7 +4747,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6028.13,
+      "market_cap_usd": 6083.89,
       "holders_fetched": 1353,
       "transfers_fetched": 2000
     },
@@ -4774,7 +4774,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5640.96,
+      "market_cap_usd": 5693.15,
       "holders_fetched": 1295,
       "transfers_fetched": 1898
     },
@@ -4801,7 +4801,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4766.14,
+      "market_cap_usd": 4810.23,
       "holders_fetched": 1293,
       "transfers_fetched": 1487
     },
@@ -4828,7 +4828,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4477.99,
+      "market_cap_usd": 4519.42,
       "holders_fetched": 1273,
       "transfers_fetched": 2000
     },
@@ -4855,7 +4855,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 12605.93,
+      "market_cap_usd": 12722.54,
       "holders_fetched": 1272,
       "transfers_fetched": 1421
     },
@@ -4882,7 +4882,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8165.68,
+      "market_cap_usd": 8241.22,
       "holders_fetched": 1270,
       "transfers_fetched": 1356
     },
@@ -4909,7 +4909,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 25404.67,
+      "market_cap_usd": 25639.69,
       "holders_fetched": 1265,
       "transfers_fetched": 2000
     },
@@ -4936,7 +4936,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 44984.48,
+      "market_cap_usd": 45400.63,
       "holders_fetched": 1264,
       "transfers_fetched": 1379
     },
@@ -4963,7 +4963,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6140.35,
+      "market_cap_usd": 6197.16,
       "holders_fetched": 1264,
       "transfers_fetched": 2000
     },
@@ -4990,7 +4990,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4245.95,
+      "market_cap_usd": 4285.23,
       "holders_fetched": 1264,
       "transfers_fetched": 2000
     },
@@ -5017,7 +5017,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4442.43,
+      "market_cap_usd": 4483.53,
       "holders_fetched": 1262,
       "transfers_fetched": 2000
     },
@@ -5044,7 +5044,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4105.25,
+      "market_cap_usd": 4143.23,
       "holders_fetched": 1261,
       "transfers_fetched": 1275
     },
@@ -5071,7 +5071,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4241.61,
+      "market_cap_usd": 4280.85,
       "holders_fetched": 1260,
       "transfers_fetched": 2000
     },
@@ -5098,7 +5098,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 9928.0,
+      "market_cap_usd": 10019.85,
       "holders_fetched": 1258,
       "transfers_fetched": 1399
     },
@@ -5125,7 +5125,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6509.55,
+      "market_cap_usd": 6569.77,
       "holders_fetched": 1258,
       "transfers_fetched": 1277
     },
@@ -5152,7 +5152,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5103.9,
+      "market_cap_usd": 5151.11,
       "holders_fetched": 1254,
       "transfers_fetched": 1439
     },
@@ -5179,7 +5179,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4388.85,
+      "market_cap_usd": 4429.45,
       "holders_fetched": 1253,
       "transfers_fetched": 2000
     },
@@ -5206,7 +5206,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5527.13,
+      "market_cap_usd": 5578.26,
       "holders_fetched": 1251,
       "transfers_fetched": 1329
     },
@@ -5233,7 +5233,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4129.3,
+      "market_cap_usd": 4167.5,
       "holders_fetched": 1249,
       "transfers_fetched": 1322
     },
@@ -5260,7 +5260,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4093.23,
+      "market_cap_usd": 4131.1,
       "holders_fetched": 1249,
       "transfers_fetched": 1326
     },
@@ -5287,7 +5287,7 @@
       "farm_sample_pct": 60.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7967.51,
+      "market_cap_usd": 8041.21,
       "holders_fetched": 4124,
       "transfers_fetched": 2000
     },
@@ -5314,7 +5314,7 @@
       "farm_sample_pct": 53.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8933.12,
+      "market_cap_usd": 9015.76,
       "holders_fetched": 3993,
       "transfers_fetched": 2000
     },
@@ -5341,7 +5341,7 @@
       "farm_sample_pct": 53.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 17962.11,
+      "market_cap_usd": 18128.28,
       "holders_fetched": 3888,
       "transfers_fetched": 2000
     },
@@ -5368,7 +5368,7 @@
       "farm_sample_pct": 46.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8705.05,
+      "market_cap_usd": 8785.58,
       "holders_fetched": 3841,
       "transfers_fetched": 2000
     },
@@ -5395,7 +5395,7 @@
       "farm_sample_pct": 46.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5744.61,
+      "market_cap_usd": 5797.75,
       "holders_fetched": 3743,
       "transfers_fetched": 2000
     },
@@ -5422,7 +5422,7 @@
       "farm_sample_pct": 60.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 36764.26,
+      "market_cap_usd": 37104.37,
       "holders_fetched": 3534,
       "transfers_fetched": 2000
     },
@@ -5449,7 +5449,7 @@
       "farm_sample_pct": 53.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7451.9,
+      "market_cap_usd": 7520.84,
       "holders_fetched": 3473,
       "transfers_fetched": 2000
     },
@@ -5476,7 +5476,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6867.81,
+      "market_cap_usd": 6931.35,
       "holders_fetched": 3168,
       "transfers_fetched": 2000
     },
@@ -5503,7 +5503,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7207.38,
+      "market_cap_usd": 7274.06,
       "holders_fetched": 2905,
       "transfers_fetched": 2000
     },
@@ -5530,7 +5530,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6997.05,
+      "market_cap_usd": 7061.78,
       "holders_fetched": 2827,
       "transfers_fetched": 2000
     },
@@ -5557,7 +5557,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6862.53,
+      "market_cap_usd": 6926.02,
       "holders_fetched": 2647,
       "transfers_fetched": 2000
     },
@@ -5584,7 +5584,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 16467.73,
+      "market_cap_usd": 16620.08,
       "holders_fetched": 2397,
       "transfers_fetched": 2000
     },
@@ -5611,7 +5611,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 9808.27,
+      "market_cap_usd": 9899.01,
       "holders_fetched": 2278,
       "transfers_fetched": 2000
     },
@@ -5638,7 +5638,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 10037.66,
+      "market_cap_usd": 10130.51,
       "holders_fetched": 2211,
       "transfers_fetched": 2000
     },
@@ -5665,7 +5665,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 13242.55,
+      "market_cap_usd": 13365.06,
       "holders_fetched": 2191,
       "transfers_fetched": 2000
     },
@@ -5692,7 +5692,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 9809.44,
+      "market_cap_usd": 9900.19,
       "holders_fetched": 2136,
       "transfers_fetched": 2000
     },
@@ -5719,7 +5719,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 11882.71,
+      "market_cap_usd": 11992.64,
       "holders_fetched": 2084,
       "transfers_fetched": 2000
     },
@@ -5746,7 +5746,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 21714.92,
+      "market_cap_usd": 21915.81,
       "holders_fetched": 2000,
       "transfers_fetched": 2000
     },
@@ -5773,7 +5773,7 @@
       "farm_sample_pct": 53.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3823.32,
+      "market_cap_usd": 3858.69,
       "holders_fetched": 1842,
       "transfers_fetched": 2000
     },
@@ -5800,7 +5800,7 @@
       "farm_sample_pct": 60.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 56605.9,
+      "market_cap_usd": 57129.56,
       "holders_fetched": 1389,
       "transfers_fetched": 1420
     },
@@ -5827,7 +5827,7 @@
       "farm_sample_pct": 80.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4919.7,
+      "market_cap_usd": 4965.21,
       "holders_fetched": 1259,
       "transfers_fetched": 1896
     },
@@ -5854,7 +5854,7 @@
       "farm_sample_pct": 80.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5278.44,
+      "market_cap_usd": 5327.27,
       "holders_fetched": 1065,
       "transfers_fetched": 1079
     },
@@ -5881,7 +5881,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5301.54,
+      "market_cap_usd": 5350.58,
       "holders_fetched": 986,
       "transfers_fetched": 997
     },
@@ -5908,7 +5908,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 19012.69,
+      "market_cap_usd": 19188.57,
       "holders_fetched": 953,
       "transfers_fetched": 1070
     },
@@ -5935,7 +5935,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4905.56,
+      "market_cap_usd": 4950.94,
       "holders_fetched": 853,
       "transfers_fetched": 888
     },
@@ -5962,7 +5962,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4571.05,
+      "market_cap_usd": 4613.34,
       "holders_fetched": 843,
       "transfers_fetched": 863
     },
@@ -5989,7 +5989,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4725.38,
+      "market_cap_usd": 4769.1,
       "holders_fetched": 819,
       "transfers_fetched": 858
     },
@@ -6016,7 +6016,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4288.03,
+      "market_cap_usd": 4327.7,
       "holders_fetched": 816,
       "transfers_fetched": 835
     },
@@ -6043,7 +6043,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5176.28,
+      "market_cap_usd": 5224.16,
       "holders_fetched": 807,
       "transfers_fetched": 814
     },
@@ -6070,7 +6070,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7573.19,
+      "market_cap_usd": 7643.25,
       "holders_fetched": 800,
       "transfers_fetched": 832
     },
@@ -6097,7 +6097,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4198.32,
+      "market_cap_usd": 4237.16,
       "holders_fetched": 793,
       "transfers_fetched": 811
     },
@@ -6124,7 +6124,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5249.08,
+      "market_cap_usd": 5297.64,
       "holders_fetched": 769,
       "transfers_fetched": 783
     },
@@ -6151,7 +6151,7 @@
       "farm_sample_pct": 33.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 88102.06,
+      "market_cap_usd": 88917.09,
       "holders_fetched": 6395,
       "transfers_fetched": 2000
     },
@@ -6178,7 +6178,7 @@
       "farm_sample_pct": 60.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6585.83,
+      "market_cap_usd": 6646.76,
       "holders_fetched": 3565,
       "transfers_fetched": 2000
     },
@@ -6205,7 +6205,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4515.68,
+      "market_cap_usd": 4557.46,
       "holders_fetched": 3367,
       "transfers_fetched": 2000
     },
@@ -6232,7 +6232,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 102486.59,
+      "market_cap_usd": 103434.7,
       "holders_fetched": 3268,
       "transfers_fetched": 2000
     },
@@ -6259,7 +6259,7 @@
       "farm_sample_pct": 66.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6243.06,
+      "market_cap_usd": 6300.81,
       "holders_fetched": 3177,
       "transfers_fetched": 2000
     },
@@ -6313,7 +6313,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 41035.72,
+      "market_cap_usd": 41415.34,
       "holders_fetched": 2454,
       "transfers_fetched": 2000
     },
@@ -6340,7 +6340,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 44253.22,
+      "market_cap_usd": 44662.61,
       "holders_fetched": 2342,
       "transfers_fetched": 2000
     },
@@ -6367,7 +6367,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6422.03,
+      "market_cap_usd": 6481.44,
       "holders_fetched": 2263,
       "transfers_fetched": 2000
     },
@@ -6394,7 +6394,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6444.28,
+      "market_cap_usd": 6503.9,
       "holders_fetched": 2250,
       "transfers_fetched": 2000
     },
@@ -6421,7 +6421,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8068.51,
+      "market_cap_usd": 8143.15,
       "holders_fetched": 1667,
       "transfers_fetched": 2000
     },
@@ -6448,7 +6448,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 150402.92,
+      "market_cap_usd": 151794.3,
       "holders_fetched": 2572,
       "transfers_fetched": 2000
     },
@@ -6475,7 +6475,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 58996.62,
+      "market_cap_usd": 59542.4,
       "holders_fetched": 1919,
       "transfers_fetched": 2000
     },
@@ -6502,7 +6502,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 9297.86,
+      "market_cap_usd": 9383.88,
       "holders_fetched": 1678,
       "transfers_fetched": 2000
     },
@@ -6529,7 +6529,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 42907.56,
+      "market_cap_usd": 43304.5,
       "holders_fetched": 1491,
       "transfers_fetched": 2000
     },
@@ -6556,7 +6556,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3451.19,
+      "market_cap_usd": 3483.12,
       "holders_fetched": 1439,
       "transfers_fetched": 2000
     },
@@ -6583,7 +6583,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4090.64,
+      "market_cap_usd": 4128.48,
       "holders_fetched": 1297,
       "transfers_fetched": 2000
     },
@@ -6610,7 +6610,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4500.89,
+      "market_cap_usd": 4542.53,
       "holders_fetched": 1235,
       "transfers_fetched": 2000
     },
@@ -6637,7 +6637,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4008.34,
+      "market_cap_usd": 4045.42,
       "holders_fetched": 1211,
       "transfers_fetched": 2000
     },
@@ -6664,7 +6664,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3266.37,
+      "market_cap_usd": 3296.59,
       "holders_fetched": 1082,
       "transfers_fetched": 2000
     },
@@ -6934,7 +6934,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2600.87,
+      "market_cap_usd": 2624.93,
       "holders_fetched": 2061,
       "transfers_fetched": 2000
     },
@@ -6961,7 +6961,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3207.77,
+      "market_cap_usd": 3237.44,
       "holders_fetched": 1827,
       "transfers_fetched": 2000
     },
@@ -6988,7 +6988,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2629.22,
+      "market_cap_usd": 2653.54,
       "holders_fetched": 1770,
       "transfers_fetched": 2000
     },
@@ -7015,7 +7015,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2904.5,
+      "market_cap_usd": 2931.37,
       "holders_fetched": 1756,
       "transfers_fetched": 2000
     },
@@ -7042,7 +7042,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2828.8,
+      "market_cap_usd": 2854.97,
       "holders_fetched": 1707,
       "transfers_fetched": 2000
     },
@@ -7069,7 +7069,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2828.83,
+      "market_cap_usd": 2855.0,
       "holders_fetched": 1693,
       "transfers_fetched": 2000
     },
@@ -7096,7 +7096,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2648.29,
+      "market_cap_usd": 2672.78,
       "holders_fetched": 1665,
       "transfers_fetched": 2000
     },
@@ -7123,7 +7123,7 @@
       "farm_sample_pct": 60.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 18179.44,
+      "market_cap_usd": 18347.62,
       "holders_fetched": 324,
       "transfers_fetched": 2000
     },
@@ -7150,7 +7150,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6167.84,
+      "market_cap_usd": 6224.9,
       "holders_fetched": 236,
       "transfers_fetched": 2000
     },
@@ -7177,7 +7177,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7023.2,
+      "market_cap_usd": 7088.17,
       "holders_fetched": 196,
       "transfers_fetched": 2000
     },
@@ -7204,7 +7204,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6810.38,
+      "market_cap_usd": 6873.38,
       "holders_fetched": 194,
       "transfers_fetched": 2000
     },
@@ -7231,7 +7231,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4768.05,
+      "market_cap_usd": 4812.16,
       "holders_fetched": 193,
       "transfers_fetched": 2000
     },
@@ -7258,7 +7258,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5358.83,
+      "market_cap_usd": 5408.4,
       "holders_fetched": 190,
       "transfers_fetched": 2000
     },
@@ -7285,7 +7285,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 29145.2,
+      "market_cap_usd": 29414.82,
       "holders_fetched": 9116,
       "transfers_fetched": 2000
     },
@@ -7312,7 +7312,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 181870.22,
+      "market_cap_usd": 183552.7,
       "holders_fetched": 7087,
       "transfers_fetched": 2000
     },
@@ -7332,13 +7332,13 @@
       "quality_pct": 44.7,
       "pool_share_pct": 18.6,
       "top_eoa_share_pct": 9.6,
-      "pool_buys_seen": 1891,
-      "burst_6h_pct": 88.3,
+      "pool_buys_seen": 1892,
+      "burst_6h_pct": 87.8,
       "ladder_pct": 2.2,
       "buy_only_pct": 50.0,
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
-      "volume_24h_usd": 0.0,
+      "volume_24h_usd": 281.76,
       "market_cap_usd": 351003474.81,
       "holders_fetched": 6561,
       "transfers_fetched": 2000
@@ -7366,7 +7366,7 @@
       "farm_sample_pct": 33.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 1427025.54,
+      "market_cap_usd": 1440226.98,
       "holders_fetched": 5466,
       "transfers_fetched": 2000
     },
@@ -7393,7 +7393,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 24971.31,
+      "market_cap_usd": 25202.32,
       "holders_fetched": 4872,
       "transfers_fetched": 2000
     },
@@ -7420,7 +7420,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 1066970.8,
+      "market_cap_usd": 1076841.37,
       "holders_fetched": 4740,
       "transfers_fetched": 2000
     },
@@ -7447,7 +7447,7 @@
       "farm_sample_pct": 66.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6455.65,
+      "market_cap_usd": 6515.38,
       "holders_fetched": 4601,
       "transfers_fetched": 2000
     },
@@ -7474,7 +7474,7 @@
       "farm_sample_pct": 33.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 131628.45,
+      "market_cap_usd": 132846.15,
       "holders_fetched": 4007,
       "transfers_fetched": 2000
     },
@@ -7528,7 +7528,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5293.58,
+      "market_cap_usd": 5342.55,
       "holders_fetched": 3460,
       "transfers_fetched": 2000
     },
@@ -7548,14 +7548,14 @@
       "quality_pct": 20.6,
       "pool_share_pct": 15.8,
       "top_eoa_share_pct": 2.3,
-      "pool_buys_seen": 196,
-      "burst_6h_pct": 34.2,
-      "ladder_pct": 7.7,
-      "buy_only_pct": 50.0,
+      "pool_buys_seen": 197,
+      "burst_6h_pct": 34.0,
+      "ladder_pct": 8.1,
+      "buy_only_pct": 48.0,
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
-      "volume_24h_usd": 0.0,
-      "market_cap_usd": 1501244.23,
+      "volume_24h_usd": 0.06,
+      "market_cap_usd": 1515132.28,
       "holders_fetched": 2857,
       "transfers_fetched": 2000
     },
@@ -7609,7 +7609,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 439958.93,
+      "market_cap_usd": 444029.0,
       "holders_fetched": 2705,
       "transfers_fetched": 2000
     },
@@ -7636,7 +7636,7 @@
       "farm_sample_pct": 46.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2795.26,
+      "market_cap_usd": 2821.12,
       "holders_fetched": 2596,
       "transfers_fetched": 2000
     },
@@ -7656,14 +7656,14 @@
       "quality_pct": 3.2,
       "pool_share_pct": 83.6,
       "top_eoa_share_pct": 0.1,
-      "pool_buys_seen": 478,
+      "pool_buys_seen": 480,
       "burst_6h_pct": 4.6,
       "ladder_pct": 0.0,
       "buy_only_pct": 0.0,
       "farm_sample_pct": 60.0,
       "farm_sample_n": 15,
-      "volume_24h_usd": 1.8,
-      "market_cap_usd": 9808.23,
+      "volume_24h_usd": 1.36,
+      "market_cap_usd": 9948.93,
       "holders_fetched": 2360,
       "transfers_fetched": 2000
     },
@@ -7690,7 +7690,7 @@
       "farm_sample_pct": 40.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5516.42,
+      "market_cap_usd": 5567.46,
       "holders_fetched": 2176,
       "transfers_fetched": 2000
     },
@@ -7717,7 +7717,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3135.22,
+      "market_cap_usd": 3164.22,
       "holders_fetched": 2155,
       "transfers_fetched": 2000
     },
@@ -7744,7 +7744,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8540.16,
+      "market_cap_usd": 8619.17,
       "holders_fetched": 1766,
       "transfers_fetched": 2000
     },
@@ -7771,7 +7771,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 13445.2,
+      "market_cap_usd": 13569.58,
       "holders_fetched": 1763,
       "transfers_fetched": 2000
     },
@@ -7798,7 +7798,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 40030.98,
+      "market_cap_usd": 40401.31,
       "holders_fetched": 1707,
       "transfers_fetched": 2000
     },
@@ -7825,7 +7825,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 10237.69,
+      "market_cap_usd": 10332.4,
       "holders_fetched": 1704,
       "transfers_fetched": 1857
     },
@@ -7852,7 +7852,7 @@
       "farm_sample_pct": 53.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4126.6,
+      "market_cap_usd": 4164.77,
       "holders_fetched": 1690,
       "transfers_fetched": 1812
     },
@@ -7879,7 +7879,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 11800.14,
+      "market_cap_usd": 11909.3,
       "holders_fetched": 1652,
       "transfers_fetched": 1752
     },
@@ -7906,7 +7906,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8028.72,
+      "market_cap_usd": 8102.99,
       "holders_fetched": 1628,
       "transfers_fetched": 1829
     },
@@ -7933,7 +7933,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 33907.9,
+      "market_cap_usd": 34221.59,
       "holders_fetched": 1551,
       "transfers_fetched": 1601
     },
@@ -7960,7 +7960,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4901.58,
+      "market_cap_usd": 4946.92,
       "holders_fetched": 1518,
       "transfers_fetched": 2000
     },
@@ -7987,7 +7987,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5134.13,
+      "market_cap_usd": 5181.63,
       "holders_fetched": 1435,
       "transfers_fetched": 2000
     },
@@ -8014,7 +8014,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3953.62,
+      "market_cap_usd": 3990.2,
       "holders_fetched": 1418,
       "transfers_fetched": 1425
     },
@@ -8041,7 +8041,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 236428.27,
+      "market_cap_usd": 238615.47,
       "holders_fetched": 1415,
       "transfers_fetched": 1476
     },
@@ -8068,7 +8068,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5712.93,
+      "market_cap_usd": 5765.78,
       "holders_fetched": 1397,
       "transfers_fetched": 1437
     },
@@ -8095,7 +8095,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3260.95,
+      "market_cap_usd": 3291.11,
       "holders_fetched": 1377,
       "transfers_fetched": 1400
     },
@@ -8122,7 +8122,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5368.26,
+      "market_cap_usd": 5417.92,
       "holders_fetched": 1361,
       "transfers_fetched": 1367
     },
@@ -8149,7 +8149,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8650.75,
+      "market_cap_usd": 8730.78,
       "holders_fetched": 1357,
       "transfers_fetched": 2000
     },
@@ -8176,7 +8176,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4461.04,
+      "market_cap_usd": 4502.31,
       "holders_fetched": 1263,
       "transfers_fetched": 1432
     },
@@ -8203,7 +8203,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 49559.49,
+      "market_cap_usd": 50017.97,
       "holders_fetched": 1259,
       "transfers_fetched": 2000
     },
@@ -8230,7 +8230,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 10095.22,
+      "market_cap_usd": 10188.61,
       "holders_fetched": 1258,
       "transfers_fetched": 1270
     },
@@ -8257,7 +8257,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 118347.85,
+      "market_cap_usd": 119442.69,
       "holders_fetched": 1245,
       "transfers_fetched": 1571
     },
@@ -8284,7 +8284,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 77072.44,
+      "market_cap_usd": 77785.43,
       "holders_fetched": 1201,
       "transfers_fetched": 1272
     },
@@ -8311,7 +8311,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4784.66,
+      "market_cap_usd": 4828.93,
       "holders_fetched": 1190,
       "transfers_fetched": 1218
     },
@@ -8338,7 +8338,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 19045.51,
+      "market_cap_usd": 19221.7,
       "holders_fetched": 1189,
       "transfers_fetched": 1254
     },
@@ -8365,7 +8365,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 8606.49,
+      "market_cap_usd": 8686.11,
       "holders_fetched": 1181,
       "transfers_fetched": 1188
     },
@@ -8392,7 +8392,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 29061.67,
+      "market_cap_usd": 29330.52,
       "holders_fetched": 1179,
       "transfers_fetched": 1286
     },
@@ -8419,7 +8419,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 26442.36,
+      "market_cap_usd": 26686.98,
       "holders_fetched": 1168,
       "transfers_fetched": 1219
     },
@@ -8446,7 +8446,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 38935.13,
+      "market_cap_usd": 39295.32,
       "holders_fetched": 1147,
       "transfers_fetched": 1160
     },
@@ -8473,7 +8473,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3819.49,
+      "market_cap_usd": 3854.83,
       "holders_fetched": 1136,
       "transfers_fetched": 1639
     },
@@ -8500,7 +8500,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4398.05,
+      "market_cap_usd": 4438.73,
       "holders_fetched": 1132,
       "transfers_fetched": 1157
     },
@@ -8527,7 +8527,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5466.28,
+      "market_cap_usd": 5516.85,
       "holders_fetched": 1127,
       "transfers_fetched": 1133
     },
@@ -8554,7 +8554,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5528.56,
+      "market_cap_usd": 5579.71,
       "holders_fetched": 1124,
       "transfers_fetched": 1147
     },
@@ -8581,7 +8581,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 1329125.9,
+      "market_cap_usd": 1341421.66,
       "holders_fetched": 1101,
       "transfers_fetched": 1304
     },
@@ -8608,7 +8608,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2551.92,
+      "market_cap_usd": 2575.53,
       "holders_fetched": 1097,
       "transfers_fetched": 2000
     },
@@ -8635,7 +8635,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3978.28,
+      "market_cap_usd": 4015.09,
       "holders_fetched": 1090,
       "transfers_fetched": 1097
     },
@@ -8662,7 +8662,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4919.72,
+      "market_cap_usd": 4965.23,
       "holders_fetched": 1064,
       "transfers_fetched": 2000
     },
@@ -8689,7 +8689,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4196.12,
+      "market_cap_usd": 4234.94,
       "holders_fetched": 1063,
       "transfers_fetched": 1071
     },
@@ -8716,7 +8716,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4030.0,
+      "market_cap_usd": 4067.29,
       "holders_fetched": 1054,
       "transfers_fetched": 1088
     },
@@ -8770,7 +8770,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 1157782.06,
+      "market_cap_usd": 1168492.72,
       "holders_fetched": 998,
       "transfers_fetched": 1089
     },
@@ -8797,7 +8797,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4152.88,
+      "market_cap_usd": 4191.3,
       "holders_fetched": 992,
       "transfers_fetched": 994
     },
@@ -8824,7 +8824,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3964.01,
+      "market_cap_usd": 4000.68,
       "holders_fetched": 954,
       "transfers_fetched": 996
     },
@@ -8851,7 +8851,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3954.08,
+      "market_cap_usd": 3990.66,
       "holders_fetched": 933,
       "transfers_fetched": 937
     },
@@ -8878,7 +8878,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3617.96,
+      "market_cap_usd": 3651.43,
       "holders_fetched": 905,
       "transfers_fetched": 928
     },
@@ -8905,7 +8905,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4215.82,
+      "market_cap_usd": 4254.82,
       "holders_fetched": 853,
       "transfers_fetched": 855
     },
@@ -8932,7 +8932,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4286.59,
+      "market_cap_usd": 4326.25,
       "holders_fetched": 843,
       "transfers_fetched": 2000
     },
@@ -8959,7 +8959,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6132.82,
+      "market_cap_usd": 6189.55,
       "holders_fetched": 841,
       "transfers_fetched": 853
     },
@@ -8979,14 +8979,14 @@
       "quality_pct": 76.4,
       "pool_share_pct": 33.3,
       "top_eoa_share_pct": 4.5,
-      "pool_buys_seen": 318,
-      "burst_6h_pct": 49.4,
-      "ladder_pct": 17.3,
+      "pool_buys_seen": 319,
+      "burst_6h_pct": 49.2,
+      "ladder_pct": 17.6,
       "buy_only_pct": 58.9,
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
-      "volume_24h_usd": 0.0,
-      "market_cap_usd": 137874.71,
+      "volume_24h_usd": 0.06,
+      "market_cap_usd": 139150.19,
       "holders_fetched": 837,
       "transfers_fetched": 2000
     },
@@ -9013,7 +9013,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5404.65,
+      "market_cap_usd": 5454.65,
       "holders_fetched": 832,
       "transfers_fetched": 835
     },
@@ -9040,7 +9040,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3001.28,
+      "market_cap_usd": 3029.05,
       "holders_fetched": 830,
       "transfers_fetched": 867
     },
@@ -9067,7 +9067,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2946.62,
+      "market_cap_usd": 2973.88,
       "holders_fetched": 824,
       "transfers_fetched": 832
     },
@@ -9094,7 +9094,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 10579.64,
+      "market_cap_usd": 10677.52,
       "holders_fetched": 812,
       "transfers_fetched": 896
     },
@@ -9121,7 +9121,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7006.39,
+      "market_cap_usd": 7071.21,
       "holders_fetched": 788,
       "transfers_fetched": 952
     },
@@ -9148,7 +9148,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5243.83,
+      "market_cap_usd": 5292.34,
       "holders_fetched": 787,
       "transfers_fetched": 793
     },
@@ -9175,7 +9175,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 40299.68,
+      "market_cap_usd": 40672.49,
       "holders_fetched": 785,
       "transfers_fetched": 810
     },
@@ -9202,7 +9202,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3637.19,
+      "market_cap_usd": 3670.84,
       "holders_fetched": 774,
       "transfers_fetched": 815
     },
@@ -9229,7 +9229,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4000.19,
+      "market_cap_usd": 4037.2,
       "holders_fetched": 771,
       "transfers_fetched": 1313
     },
@@ -9256,7 +9256,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5711.41,
+      "market_cap_usd": 5764.25,
       "holders_fetched": 766,
       "transfers_fetched": 928
     },
@@ -9283,7 +9283,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4694.13,
+      "market_cap_usd": 4737.55,
       "holders_fetched": 743,
       "transfers_fetched": 749
     },
@@ -9310,7 +9310,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4402.79,
+      "market_cap_usd": 4443.52,
       "holders_fetched": 732,
       "transfers_fetched": 889
     },
@@ -9337,7 +9337,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5876.41,
+      "market_cap_usd": 5930.78,
       "holders_fetched": 732,
       "transfers_fetched": 920
     },
@@ -9364,7 +9364,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2754.17,
+      "market_cap_usd": 2779.64,
       "holders_fetched": 725,
       "transfers_fetched": 2000
     },
@@ -9391,7 +9391,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2589.68,
+      "market_cap_usd": 2613.63,
       "holders_fetched": 717,
       "transfers_fetched": 728
     },
@@ -9418,7 +9418,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2818.22,
+      "market_cap_usd": 2844.29,
       "holders_fetched": 712,
       "transfers_fetched": 754
     },
@@ -9445,7 +9445,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6403.94,
+      "market_cap_usd": 6463.18,
       "holders_fetched": 710,
       "transfers_fetched": 876
     },
@@ -9472,7 +9472,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5258.89,
+      "market_cap_usd": 5307.54,
       "holders_fetched": 693,
       "transfers_fetched": 697
     },
@@ -9499,7 +9499,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2660.84,
+      "market_cap_usd": 2685.45,
       "holders_fetched": 693,
       "transfers_fetched": 749
     },
@@ -9526,7 +9526,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5152.18,
+      "market_cap_usd": 5199.84,
       "holders_fetched": 680,
       "transfers_fetched": 693
     },
@@ -9553,7 +9553,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4626.72,
+      "market_cap_usd": 4669.52,
       "holders_fetched": 676,
       "transfers_fetched": 711
     },
@@ -9580,7 +9580,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6208.05,
+      "market_cap_usd": 6265.48,
       "holders_fetched": 666,
       "transfers_fetched": 2000
     },
@@ -9607,7 +9607,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2736.52,
+      "market_cap_usd": 2761.84,
       "holders_fetched": 662,
       "transfers_fetched": 1302
     },
@@ -9634,7 +9634,7 @@
       "farm_sample_pct": 40.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7660.77,
+      "market_cap_usd": 7731.64,
       "holders_fetched": 657,
       "transfers_fetched": 841
     },
@@ -9661,7 +9661,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3679.55,
+      "market_cap_usd": 3713.59,
       "holders_fetched": 657,
       "transfers_fetched": 2000
     },
@@ -9688,7 +9688,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2670.86,
+      "market_cap_usd": 2695.57,
       "holders_fetched": 645,
       "transfers_fetched": 2000
     },
@@ -9715,7 +9715,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3777.23,
+      "market_cap_usd": 3812.18,
       "holders_fetched": 643,
       "transfers_fetched": 687
     },
@@ -9742,7 +9742,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4084.52,
+      "market_cap_usd": 4122.31,
       "holders_fetched": 640,
       "transfers_fetched": 641
     },
@@ -9769,7 +9769,7 @@
       "farm_sample_pct": 33.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2860.92,
+      "market_cap_usd": 2887.39,
       "holders_fetched": 632,
       "transfers_fetched": 1350
     },
@@ -9796,7 +9796,7 @@
       "farm_sample_pct": 33.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 26948.84,
+      "market_cap_usd": 27198.15,
       "holders_fetched": 629,
       "transfers_fetched": 652
     },
@@ -9823,7 +9823,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4248.41,
+      "market_cap_usd": 4287.72,
       "holders_fetched": 626,
       "transfers_fetched": 630
     },
@@ -9850,7 +9850,7 @@
       "farm_sample_pct": 40.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3059.59,
+      "market_cap_usd": 3087.9,
       "holders_fetched": 625,
       "transfers_fetched": 1429
     },
@@ -9877,7 +9877,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3842.79,
+      "market_cap_usd": 3878.34,
       "holders_fetched": 623,
       "transfers_fetched": 624
     },
@@ -9904,7 +9904,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2898159.74,
+      "market_cap_usd": 2924970.67,
       "holders_fetched": 620,
       "transfers_fetched": 670
     },
@@ -9931,7 +9931,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 9725.99,
+      "market_cap_usd": 9815.97,
       "holders_fetched": 620,
       "transfers_fetched": 635
     },
@@ -9958,7 +9958,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 12609.48,
+      "market_cap_usd": 12726.13,
       "holders_fetched": 608,
       "transfers_fetched": 624
     },
@@ -9985,7 +9985,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3925.35,
+      "market_cap_usd": 3961.66,
       "holders_fetched": 605,
       "transfers_fetched": 608
     },
@@ -10012,7 +10012,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3275.31,
+      "market_cap_usd": 3305.61,
       "holders_fetched": 596,
       "transfers_fetched": 608
     },
@@ -10039,7 +10039,7 @@
       "farm_sample_pct": 40.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3771.91,
+      "market_cap_usd": 3806.81,
       "holders_fetched": 591,
       "transfers_fetched": 610
     },
@@ -10066,7 +10066,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3656.26,
+      "market_cap_usd": 3690.08,
       "holders_fetched": 575,
       "transfers_fetched": 581
     },
@@ -10093,7 +10093,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 40901.55,
+      "market_cap_usd": 41279.93,
       "holders_fetched": 569,
       "transfers_fetched": 579
     },
@@ -10120,7 +10120,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2755.22,
+      "market_cap_usd": 2780.71,
       "holders_fetched": 568,
       "transfers_fetched": 600
     },
@@ -10147,7 +10147,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4304.39,
+      "market_cap_usd": 4344.21,
       "holders_fetched": 564,
       "transfers_fetched": 714
     },
@@ -10174,7 +10174,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4144.38,
+      "market_cap_usd": 4182.72,
       "holders_fetched": 551,
       "transfers_fetched": 556
     },
@@ -10201,7 +10201,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 53548.99,
+      "market_cap_usd": 54044.37,
       "holders_fetched": 544,
       "transfers_fetched": 553
     },
@@ -10228,7 +10228,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 19253.14,
+      "market_cap_usd": 19431.25,
       "holders_fetched": 543,
       "transfers_fetched": 550
     },
@@ -10255,7 +10255,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3121.25,
+      "market_cap_usd": 3150.12,
       "holders_fetched": 537,
       "transfers_fetched": 1296
     },
@@ -10282,7 +10282,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4307.81,
+      "market_cap_usd": 4347.66,
       "holders_fetched": 535,
       "transfers_fetched": 689
     },
@@ -10309,7 +10309,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3031.26,
+      "market_cap_usd": 3059.3,
       "holders_fetched": 535,
       "transfers_fetched": 545
     },
@@ -10336,7 +10336,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2642.85,
+      "market_cap_usd": 2667.3,
       "holders_fetched": 526,
       "transfers_fetched": 558
     },
@@ -10363,7 +10363,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2568.11,
+      "market_cap_usd": 2591.87,
       "holders_fetched": 526,
       "transfers_fetched": 536
     },
@@ -10390,7 +10390,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3961.57,
+      "market_cap_usd": 3998.22,
       "holders_fetched": 523,
       "transfers_fetched": 528
     },
@@ -10417,7 +10417,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2597.39,
+      "market_cap_usd": 2621.42,
       "holders_fetched": 520,
       "transfers_fetched": 524
     },
@@ -10444,7 +10444,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 31122.1,
+      "market_cap_usd": 31410.01,
       "holders_fetched": 508,
       "transfers_fetched": 518
     },
@@ -10471,7 +10471,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3239.63,
+      "market_cap_usd": 3269.6,
       "holders_fetched": 507,
       "transfers_fetched": 1316
     },
@@ -10498,7 +10498,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3737.52,
+      "market_cap_usd": 3772.09,
       "holders_fetched": 504,
       "transfers_fetched": 1119
     },
@@ -10525,7 +10525,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2910.64,
+      "market_cap_usd": 2937.57,
       "holders_fetched": 493,
       "transfers_fetched": 1324
     },
@@ -10552,7 +10552,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4787.9,
+      "market_cap_usd": 4832.19,
       "holders_fetched": 491,
       "transfers_fetched": 547
     },
@@ -10579,7 +10579,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2587.14,
+      "market_cap_usd": 2611.08,
       "holders_fetched": 489,
       "transfers_fetched": 1055
     },
@@ -10606,7 +10606,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2685.07,
+      "market_cap_usd": 2709.91,
       "holders_fetched": 474,
       "transfers_fetched": 1150
     },
@@ -10633,7 +10633,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2596.32,
+      "market_cap_usd": 2620.34,
       "holders_fetched": 473,
       "transfers_fetched": 1586
     },
@@ -10660,7 +10660,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3980.94,
+      "market_cap_usd": 4017.77,
       "holders_fetched": 469,
       "transfers_fetched": 473
     },
@@ -10687,7 +10687,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6082.67,
+      "market_cap_usd": 6138.94,
       "holders_fetched": 467,
       "transfers_fetched": 1008
     },
@@ -10714,7 +10714,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6842.72,
+      "market_cap_usd": 6906.02,
       "holders_fetched": 466,
       "transfers_fetched": 485
     },
@@ -10741,7 +10741,7 @@
       "farm_sample_pct": 33.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2997.41,
+      "market_cap_usd": 3025.14,
       "holders_fetched": 466,
       "transfers_fetched": 474
     },
@@ -10768,7 +10768,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3997.4,
+      "market_cap_usd": 4034.38,
       "holders_fetched": 463,
       "transfers_fetched": 503
     },
@@ -10795,7 +10795,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3095.39,
+      "market_cap_usd": 3124.02,
       "holders_fetched": 457,
       "transfers_fetched": 464
     },
@@ -10822,7 +10822,7 @@
       "farm_sample_pct": 33.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3606.73,
+      "market_cap_usd": 3640.1,
       "holders_fetched": 452,
       "transfers_fetched": 473
     },
@@ -10849,7 +10849,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5409.04,
+      "market_cap_usd": 5459.08,
       "holders_fetched": 447,
       "transfers_fetched": 609
     },
@@ -10876,7 +10876,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2547.38,
+      "market_cap_usd": 2570.95,
       "holders_fetched": 446,
       "transfers_fetched": 1007
     },
@@ -10903,7 +10903,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2667.64,
+      "market_cap_usd": 2692.31,
       "holders_fetched": 436,
       "transfers_fetched": 1099
     },
@@ -10930,7 +10930,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2675.91,
+      "market_cap_usd": 2700.66,
       "holders_fetched": 434,
       "transfers_fetched": 954
     },
@@ -10957,7 +10957,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7726.13,
+      "market_cap_usd": 7797.61,
       "holders_fetched": 431,
       "transfers_fetched": 634
     },
@@ -10984,7 +10984,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3955.49,
+      "market_cap_usd": 3992.08,
       "holders_fetched": 429,
       "transfers_fetched": 459
     },
@@ -11011,7 +11011,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3151.27,
+      "market_cap_usd": 3180.42,
       "holders_fetched": 417,
       "transfers_fetched": 418
     },
@@ -11038,7 +11038,7 @@
       "farm_sample_pct": 60.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7684.15,
+      "market_cap_usd": 7755.24,
       "holders_fetched": 414,
       "transfers_fetched": 418
     },
@@ -11065,7 +11065,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3732.55,
+      "market_cap_usd": 3767.08,
       "holders_fetched": 414,
       "transfers_fetched": 419
     },
@@ -11092,7 +11092,7 @@
       "farm_sample_pct": 46.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3742.2,
+      "market_cap_usd": 3776.82,
       "holders_fetched": 411,
       "transfers_fetched": 430
     },
@@ -11119,7 +11119,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2853.52,
+      "market_cap_usd": 2879.92,
       "holders_fetched": 400,
       "transfers_fetched": 405
     },
@@ -11146,7 +11146,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3987.65,
+      "market_cap_usd": 4024.54,
       "holders_fetched": 394,
       "transfers_fetched": 399
     },
@@ -11173,7 +11173,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3140.9,
+      "market_cap_usd": 3169.96,
       "holders_fetched": 388,
       "transfers_fetched": 824
     },
@@ -11200,7 +11200,7 @@
       "farm_sample_pct": 40.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6614.5,
+      "market_cap_usd": 6675.69,
       "holders_fetched": 382,
       "transfers_fetched": 393
     },
@@ -11227,7 +11227,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3067.73,
+      "market_cap_usd": 3096.11,
       "holders_fetched": 365,
       "transfers_fetched": 370
     },
@@ -11254,7 +11254,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2585.26,
+      "market_cap_usd": 2609.17,
       "holders_fetched": 329,
       "transfers_fetched": 341
     },
@@ -11281,7 +11281,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2944.03,
+      "market_cap_usd": 2971.27,
       "holders_fetched": 326,
       "transfers_fetched": 334
     },
@@ -11308,7 +11308,7 @@
       "farm_sample_pct": 53.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3730.5,
+      "market_cap_usd": 3765.01,
       "holders_fetched": 318,
       "transfers_fetched": 343
     },
@@ -11335,7 +11335,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2621.78,
+      "market_cap_usd": 2646.03,
       "holders_fetched": 312,
       "transfers_fetched": 370
     },
@@ -11362,7 +11362,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2589.44,
+      "market_cap_usd": 2613.39,
       "holders_fetched": 308,
       "transfers_fetched": 312
     },
@@ -11389,7 +11389,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5711.5,
+      "market_cap_usd": 5764.34,
       "holders_fetched": 306,
       "transfers_fetched": 316
     },
@@ -11416,7 +11416,7 @@
       "farm_sample_pct": 73.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4697.22,
+      "market_cap_usd": 4740.67,
       "holders_fetched": 304,
       "transfers_fetched": 1572
     },
@@ -11443,7 +11443,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4272.94,
+      "market_cap_usd": 4312.47,
       "holders_fetched": 300,
       "transfers_fetched": 447
     },
@@ -11470,7 +11470,7 @@
       "farm_sample_pct": 26.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5564.45,
+      "market_cap_usd": 5615.93,
       "holders_fetched": 297,
       "transfers_fetched": 310
     },
@@ -11497,7 +11497,7 @@
       "farm_sample_pct": 73.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2660.96,
+      "market_cap_usd": 2685.58,
       "holders_fetched": 288,
       "transfers_fetched": 289
     },
@@ -11524,7 +11524,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 7817.97,
+      "market_cap_usd": 7890.3,
       "holders_fetched": 284,
       "transfers_fetched": 345
     },
@@ -11551,7 +11551,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3971.92,
+      "market_cap_usd": 4008.66,
       "holders_fetched": 279,
       "transfers_fetched": 469
     },
@@ -11578,7 +11578,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 23686.32,
+      "market_cap_usd": 23905.45,
       "holders_fetched": 275,
       "transfers_fetched": 863
     },
@@ -11605,7 +11605,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3451.15,
+      "market_cap_usd": 3483.08,
       "holders_fetched": 271,
       "transfers_fetched": 291
     },
@@ -11632,7 +11632,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5239.09,
+      "market_cap_usd": 5287.56,
       "holders_fetched": 269,
       "transfers_fetched": 281
     },
@@ -11659,7 +11659,7 @@
       "farm_sample_pct": 40.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2824.9,
+      "market_cap_usd": 2851.03,
       "holders_fetched": 266,
       "transfers_fetched": 277
     },
@@ -11686,7 +11686,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3957.94,
+      "market_cap_usd": 3994.56,
       "holders_fetched": 261,
       "transfers_fetched": 414
     },
@@ -11713,7 +11713,7 @@
       "farm_sample_pct": 93.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3529.5,
+      "market_cap_usd": 3562.15,
       "holders_fetched": 257,
       "transfers_fetched": 288
     },
@@ -11740,7 +11740,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 9579.01,
+      "market_cap_usd": 9667.62,
       "holders_fetched": 231,
       "transfers_fetched": 344
     },
@@ -11767,7 +11767,7 @@
       "farm_sample_pct": 13.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4384.83,
+      "market_cap_usd": 4425.39,
       "holders_fetched": 230,
       "transfers_fetched": 368
     },
@@ -11794,7 +11794,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2680.85,
+      "market_cap_usd": 2705.65,
       "holders_fetched": 224,
       "transfers_fetched": 225
     },
@@ -11821,7 +11821,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3831.07,
+      "market_cap_usd": 3866.51,
       "holders_fetched": 223,
       "transfers_fetched": 233
     },
@@ -11848,7 +11848,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4083.39,
+      "market_cap_usd": 4121.16,
       "holders_fetched": 218,
       "transfers_fetched": 364
     },
@@ -11875,7 +11875,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4094.58,
+      "market_cap_usd": 4132.46,
       "holders_fetched": 217,
       "transfers_fetched": 365
     },
@@ -11902,7 +11902,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3987.46,
+      "market_cap_usd": 4024.35,
       "holders_fetched": 212,
       "transfers_fetched": 356
     },
@@ -11929,7 +11929,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2602.72,
+      "market_cap_usd": 2626.8,
       "holders_fetched": 211,
       "transfers_fetched": 2000
     },
@@ -11956,7 +11956,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2854.45,
+      "market_cap_usd": 2880.86,
       "holders_fetched": 210,
       "transfers_fetched": 214
     },
@@ -11983,7 +11983,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4205.65,
+      "market_cap_usd": 4244.55,
       "holders_fetched": 209,
       "transfers_fetched": 354
     },
@@ -12010,7 +12010,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3893.23,
+      "market_cap_usd": 3929.25,
       "holders_fetched": 206,
       "transfers_fetched": 340
     },
@@ -12037,7 +12037,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4269.06,
+      "market_cap_usd": 4308.56,
       "holders_fetched": 205,
       "transfers_fetched": 343
     },
@@ -12064,7 +12064,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3996.01,
+      "market_cap_usd": 4032.98,
       "holders_fetched": 205,
       "transfers_fetched": 352
     },
@@ -12091,7 +12091,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4122.63,
+      "market_cap_usd": 4160.77,
       "holders_fetched": 203,
       "transfers_fetched": 215
     },
@@ -12118,7 +12118,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4157.87,
+      "market_cap_usd": 4196.33,
       "holders_fetched": 202,
       "transfers_fetched": 351
     },
@@ -12145,7 +12145,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3889.56,
+      "market_cap_usd": 3925.54,
       "holders_fetched": 201,
       "transfers_fetched": 228
     },
@@ -12172,7 +12172,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3667.32,
+      "market_cap_usd": 3701.24,
       "holders_fetched": 196,
       "transfers_fetched": 244
     },
@@ -12199,7 +12199,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3991.81,
+      "market_cap_usd": 4028.73,
       "holders_fetched": 192,
       "transfers_fetched": 344
     },
@@ -12226,7 +12226,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3990.49,
+      "market_cap_usd": 4027.41,
       "holders_fetched": 191,
       "transfers_fetched": 348
     },
@@ -12253,7 +12253,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2966.68,
+      "market_cap_usd": 2994.13,
       "holders_fetched": 191,
       "transfers_fetched": 243
     },
@@ -12280,7 +12280,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4265.11,
+      "market_cap_usd": 4304.57,
       "holders_fetched": 190,
       "transfers_fetched": 192
     },
@@ -12307,7 +12307,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4026.98,
+      "market_cap_usd": 4064.23,
       "holders_fetched": 172,
       "transfers_fetched": 174
     },
@@ -12334,7 +12334,7 @@
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4622.35,
+      "market_cap_usd": 4665.11,
       "holders_fetched": 164,
       "transfers_fetched": 172
     },
@@ -12361,7 +12361,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2655.1,
+      "market_cap_usd": 2679.66,
       "holders_fetched": 162,
       "transfers_fetched": 185
     },
@@ -12388,7 +12388,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6105.39,
+      "market_cap_usd": 6161.87,
       "holders_fetched": 157,
       "transfers_fetched": 176
     },
@@ -12415,7 +12415,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4758.17,
+      "market_cap_usd": 4802.18,
       "holders_fetched": 153,
       "transfers_fetched": 154
     },
@@ -12442,7 +12442,7 @@
       "farm_sample_pct": 46.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 153799.44,
+      "market_cap_usd": 155222.24,
       "holders_fetched": 149,
       "transfers_fetched": 166
     },
@@ -12469,7 +12469,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3073.81,
+      "market_cap_usd": 3102.25,
       "holders_fetched": 139,
       "transfers_fetched": 790
     },
@@ -12496,7 +12496,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2636.62,
+      "market_cap_usd": 2661.01,
       "holders_fetched": 135,
       "transfers_fetched": 146
     },
@@ -12523,7 +12523,7 @@
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3292.29,
+      "market_cap_usd": 3322.75,
       "holders_fetched": 134,
       "transfers_fetched": 160
     },
@@ -12550,7 +12550,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4305.94,
+      "market_cap_usd": 4345.77,
       "holders_fetched": 131,
       "transfers_fetched": 134
     },
@@ -12577,7 +12577,7 @@
       "farm_sample_pct": 73.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2948.71,
+      "market_cap_usd": 2975.99,
       "holders_fetched": 130,
       "transfers_fetched": 160
     },
@@ -12604,7 +12604,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 5264.11,
+      "market_cap_usd": 5312.81,
       "holders_fetched": 128,
       "transfers_fetched": 133
     },
@@ -12631,7 +12631,7 @@
       "farm_sample_pct": 0.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4521.37,
+      "market_cap_usd": 4563.2,
       "holders_fetched": 128,
       "transfers_fetched": 132
     },
@@ -12658,7 +12658,7 @@
       "farm_sample_pct": 73.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4013.75,
+      "market_cap_usd": 4050.88,
       "holders_fetched": 118,
       "transfers_fetched": 123
     },
@@ -12685,7 +12685,7 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6627.68,
+      "market_cap_usd": 6688.99,
       "holders_fetched": 118,
       "transfers_fetched": 384
     },
@@ -12712,7 +12712,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3840.42,
+      "market_cap_usd": 3875.95,
       "holders_fetched": 117,
       "transfers_fetched": 119
     },
@@ -12739,7 +12739,7 @@
       "farm_sample_pct": 80.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3808.85,
+      "market_cap_usd": 3844.08,
       "holders_fetched": 117,
       "transfers_fetched": 133
     },
@@ -12766,7 +12766,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3840.11,
+      "market_cap_usd": 3875.64,
       "holders_fetched": 115,
       "transfers_fetched": 115
     },
@@ -12793,7 +12793,7 @@
       "farm_sample_pct": 46.7,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 12790.36,
+      "market_cap_usd": 12908.69,
       "holders_fetched": 113,
       "transfers_fetched": 122
     },
@@ -12820,7 +12820,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6428.52,
+      "market_cap_usd": 6487.99,
       "holders_fetched": 111,
       "transfers_fetched": 114
     },
@@ -12847,36 +12847,9 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 4033.73,
+      "market_cap_usd": 4071.05,
       "holders_fetched": 108,
       "transfers_fetched": 110
-    },
-    {
-      "status": "ok",
-      "family": "",
-      "family_size": 1,
-      "symbol": "Solak",
-      "name": "Kalos",
-      "address": "0x360a5faB11acc9A12d4BE70E75aeDF5F5A84E88d",
-      "raw_holders": 106,
-      "eoa_holders": 105,
-      "clone_wallets": 95,
-      "largest_cluster": 55,
-      "cross_token_wallets": 84,
-      "est_organic": 5,
-      "quality_pct": 4.8,
-      "pool_share_pct": 44.6,
-      "top_eoa_share_pct": 55.0,
-      "pool_buys_seen": 118,
-      "burst_6h_pct": 94.1,
-      "ladder_pct": 76.3,
-      "buy_only_pct": 97.2,
-      "farm_sample_pct": 46.7,
-      "farm_sample_n": 15,
-      "volume_24h_usd": 0.0,
-      "market_cap_usd": 11624.39,
-      "holders_fetched": 106,
-      "transfers_fetched": 123
     },
     {
       "status": "ok",
@@ -12901,9 +12874,36 @@
       "farm_sample_pct": 100.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2703.49,
+      "market_cap_usd": 2728.5,
       "holders_fetched": 106,
       "transfers_fetched": 118
+    },
+    {
+      "status": "ok",
+      "family": "",
+      "family_size": 1,
+      "symbol": "Solak",
+      "name": "Kalos",
+      "address": "0x360a5faB11acc9A12d4BE70E75aeDF5F5A84E88d",
+      "raw_holders": 106,
+      "eoa_holders": 105,
+      "clone_wallets": 95,
+      "largest_cluster": 55,
+      "cross_token_wallets": 84,
+      "est_organic": 5,
+      "quality_pct": 4.8,
+      "pool_share_pct": 44.6,
+      "top_eoa_share_pct": 55.0,
+      "pool_buys_seen": 118,
+      "burst_6h_pct": 94.1,
+      "ladder_pct": 76.3,
+      "buy_only_pct": 97.2,
+      "farm_sample_pct": 46.7,
+      "farm_sample_n": 15,
+      "volume_24h_usd": 0.0,
+      "market_cap_usd": 11731.93,
+      "holders_fetched": 106,
+      "transfers_fetched": 123
     },
     {
       "status": "ok",
@@ -12955,7 +12955,7 @@
       "farm_sample_pct": null,
       "farm_sample_n": 0,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 3840.51,
+      "market_cap_usd": 3876.04,
       "holders_fetched": 102,
       "transfers_fetched": 102
     },
@@ -12982,7 +12982,7 @@
       "farm_sample_pct": 80.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 2742.48,
+      "market_cap_usd": 2767.86,
       "holders_fetched": 102,
       "transfers_fetched": 104
     },
@@ -13003,12 +13003,12 @@
       "pool_share_pct": 9.9,
       "top_eoa_share_pct": 70.4,
       "pool_buys_seen": 997,
-      "burst_6h_pct": 57.5,
-      "ladder_pct": 42.2,
+      "burst_6h_pct": 86.4,
+      "ladder_pct": 62.8,
       "buy_only_pct": 0.0,
       "farm_sample_pct": 86.7,
       "farm_sample_n": 15,
-      "volume_24h_usd": 161.26,
+      "volume_24h_usd": 882.09,
       "market_cap_usd": 629568846.93,
       "holders_fetched": 10000,
       "transfers_fetched": 2000
@@ -13030,13 +13030,13 @@
       "pool_share_pct": 45.3,
       "top_eoa_share_pct": 18.8,
       "pool_buys_seen": 1999,
-      "burst_6h_pct": 97.7,
+      "burst_6h_pct": 99.9,
       "ladder_pct": 100.0,
       "buy_only_pct": 0.0,
       "farm_sample_pct": 6.7,
       "farm_sample_n": 15,
-      "volume_24h_usd": 15.77,
-      "market_cap_usd": 1228821.24,
+      "volume_24h_usd": 201.18,
+      "market_cap_usd": 1242448.22,
       "holders_fetched": 10000,
       "transfers_fetched": 2000
     },
@@ -13074,7 +13074,7 @@
       "symbol": "Oxy-USDC",
       "name": "Oxy USDC",
       "address": "0xa4CE6e6C719f7FB524230C367948039b078683E4",
-      "raw_holders": 32333,
+      "raw_holders": 32353,
       "eoa_holders": 9984,
       "clone_wallets": 8810,
       "largest_cluster": 784,
@@ -13083,8 +13083,8 @@
       "quality_pct": null,
       "pool_share_pct": 84.0,
       "top_eoa_share_pct": 0.2,
-      "pool_buys_seen": 24,
-      "burst_6h_pct": 50.0,
+      "pool_buys_seen": 23,
+      "burst_6h_pct": 52.2,
       "ladder_pct": 100.0,
       "buy_only_pct": 8.7,
       "farm_sample_pct": 0.0,
@@ -13117,7 +13117,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 299056.27,
+      "market_cap_usd": 301822.84,
       "holders_fetched": 10000,
       "transfers_fetched": 2000
     },
@@ -13144,7 +13144,7 @@
       "farm_sample_pct": 73.3,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 387454.8,
+      "market_cap_usd": 391039.15,
       "holders_fetched": 10000,
       "transfers_fetched": 2000
     },
@@ -13225,7 +13225,7 @@
       "farm_sample_pct": 20.0,
       "farm_sample_n": 15,
       "volume_24h_usd": 0.0,
-      "market_cap_usd": 6833.01,
+      "market_cap_usd": 6896.22,
       "holders_fetched": 10000,
       "transfers_fetched": 2000
     }
