@@ -2,7 +2,7 @@
   "address": "0xc9e3C415e6A64eF6376c62555CB22286922b65DF",
   "symbol": "PAIN",
   "name": "Max pain",
-  "snapshot": "2026-12-16T05:03:57.608527+00:00",
+  "snapshot": "2026-12-16T20:06:59.408516+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4778.8,
+    "market_cap_usd": 4750.09,
     "holders_fetched": 819,
     "transfers_fetched": 858
   },

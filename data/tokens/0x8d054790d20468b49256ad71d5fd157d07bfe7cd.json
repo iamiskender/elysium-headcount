@@ -2,7 +2,7 @@
   "address": "0x8D054790d20468b49256aD71D5Fd157d07bfe7CD",
   "symbol": "ABY",
   "name": "Astrorabby",
-  "snapshot": "2026-12-16T05:03:57.608527+00:00",
+  "snapshot": "2026-12-16T20:06:59.408516+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 6.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 13610.11,
+    "market_cap_usd": 13515.5,
     "holders_fetched": 1763,
     "transfers_fetched": 2000
   },

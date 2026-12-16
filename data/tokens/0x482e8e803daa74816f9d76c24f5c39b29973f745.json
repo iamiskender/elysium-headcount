@@ -2,7 +2,7 @@
   "address": "0x482e8e803DAA74816f9D76c24f5c39b29973f745",
   "symbol": "EACC",
   "name": "signal",
-  "snapshot": "2026-12-16T05:03:57.608527+00:00",
+  "snapshot": "2026-12-16T20:06:59.408516+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 86.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4335.06,
+    "market_cap_usd": 4309.01,
     "holders_fetched": 843,
     "transfers_fetched": 2000
   },

@@ -2,10 +2,10 @@
   "address": "0x826D06a8477ABaC8bb6135e39127a85AA7fFFf39",
   "symbol": "EAGLE",
   "name": "Silver Eagle",
-  "snapshot": "2026-12-16T05:03:57.608527+00:00",
+  "snapshot": "2026-12-16T20:06:59.408516+00:00",
   "latest": {
     "status": "ok",
-    "family": "F15",
+    "family": "F14",
     "family_size": 2,
     "symbol": "EAGLE",
     "name": "Silver Eagle",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 73.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 13515.32,
+    "market_cap_usd": 13434.12,
     "holders_fetched": 679,
     "transfers_fetched": 1917
   },

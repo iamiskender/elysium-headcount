@@ -2,7 +2,7 @@
   "address": "0x723b8dFc34B38C022aE49283688415D34aC5D23A",
   "symbol": "TATOS",
   "name": "PAWTATO",
-  "snapshot": "2026-12-16T05:03:57.608527+00:00",
+  "snapshot": "2026-12-16T20:06:59.408516+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5298.32,
+    "market_cap_usd": 5266.49,
     "holders_fetched": 269,
     "transfers_fetched": 281
   },

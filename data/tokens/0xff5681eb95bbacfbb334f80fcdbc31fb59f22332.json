@@ -2,7 +2,7 @@
   "address": "0xfF5681eB95bBaCfbB334F80fCDBc31fB59F22332",
   "symbol": "WETH",
   "name": "Wrapped Ether",
-  "snapshot": "2026-12-16T05:03:57.608527+00:00",
+  "snapshot": "2026-12-16T20:06:59.408516+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -25,8 +25,8 @@
     "buy_only_pct": 0.0,
     "farm_sample_pct": 60.0,
     "farm_sample_n": 15,
-    "volume_24h_usd": 2.28,
-    "market_cap_usd": 10297.93,
+    "volume_24h_usd": 1.0,
+    "market_cap_usd": 9965.99,
     "holders_fetched": 2360,
     "transfers_fetched": 2000
   },

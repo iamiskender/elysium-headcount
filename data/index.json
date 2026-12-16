@@ -1,10 +1,10 @@
 {
-  "snapshot": "2026-12-16T05:03:57.608527+00:00",
+  "snapshot": "2026-12-16T20:06:59.408516+00:00",
   "totals": {
-    "tokens": 481,
-    "raw": 424763,
-    "eoa": 424136,
-    "organic": 48153
+    "tokens": 480,
+    "raw": 422678,
+    "eoa": 422052,
+    "organic": 48940
   },
   "days_recorded": 33,
   "tokens": [
@@ -1454,7 +1454,7 @@
       "address": "0x66CdC1546E68CdfD1c88e042D3eb2fF89c1E281F",
       "symbol": "goon",
       "status": "ok",
-      "organic_share_pct": 3.3,
+      "organic_share_pct": 3.9,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x66cdc1546e68cdfd1c88e042d3eb2ff89c1e281f.json"
     },
     {
@@ -1533,13 +1533,6 @@
       "status": "ok",
       "organic_share_pct": 1.0,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x707feef3b21e5cd8c058b80c7eddc29fedbd8a97.json"
-    },
-    {
-      "address": "0x4F6bcadCc56F822A9438FFAaCF12a6C3B365c33d",
-      "symbol": "HFUN",
-      "status": "ok",
-      "organic_share_pct": 1.1,
-      "url": "https://elysium-headcount.vercel.app/data/tokens/0x4f6bcadcc56f822a9438ffaacf12a6c3b365c33d.json"
     },
     {
       "address": "0x986a52e5ffD9a6f42453b76acB095b8DcB6aD205",
@@ -3351,7 +3344,7 @@
       "address": "0x2D1CAFA3751cAAe3F5a08878D921bD1636cDf9DA",
       "symbol": "wut",
       "status": "ok",
-      "organic_share_pct": 22.1,
+      "organic_share_pct": 38.6,
       "url": "https://elysium-headcount.vercel.app/data/tokens/0x2d1cafa3751caae3f5a08878d921bd1636cdf9da.json"
     },
     {
