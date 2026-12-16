@@ -2,7 +2,7 @@
   "address": "0xd11e807c24F73Dc4D681d29E1Eb8d2D102b94C4d",
   "symbol": "MCDx",
   "name": "McDonald's",
-  "snapshot": "2026-12-15T01:06:55.668443+00:00",
+  "snapshot": "2026-12-16T05:03:57.608527+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -177,6 +177,12 @@
     },
     {
       "date": "2026-12-15",
+      "organic_share_pct": 6.8,
+      "organic_holders": 10,
+      "reported_holders": 147
+    },
+    {
+      "date": "2026-12-16",
       "organic_share_pct": 6.8,
       "organic_holders": 10,
       "reported_holders": 147

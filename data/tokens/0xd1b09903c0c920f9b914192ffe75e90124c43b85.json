@@ -2,7 +2,7 @@
   "address": "0xD1b09903c0C920f9b914192Ffe75e90124C43B85",
   "symbol": "AMZNx",
   "name": "Amazon.com",
-  "snapshot": "2026-12-15T01:06:55.668443+00:00",
+  "snapshot": "2026-12-16T05:03:57.608527+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -177,6 +177,12 @@
     },
     {
       "date": "2026-12-15",
+      "organic_share_pct": 5.0,
+      "organic_holders": 7,
+      "reported_holders": 140
+    },
+    {
+      "date": "2026-12-16",
       "organic_share_pct": 5.0,
       "organic_holders": 7,
       "reported_holders": 140

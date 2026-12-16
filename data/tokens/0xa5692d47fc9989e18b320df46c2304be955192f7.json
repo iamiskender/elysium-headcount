@@ -2,7 +2,7 @@
   "address": "0xA5692D47Fc9989e18b320Df46C2304be955192F7",
   "symbol": "MFERS",
   "name": "Elysium MFers",
-  "snapshot": "2026-12-15T01:06:55.668443+00:00",
+  "snapshot": "2026-12-16T05:03:57.608527+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 12722.54,
+    "market_cap_usd": 12748.44,
     "holders_fetched": 1272,
     "transfers_fetched": 1421
   },
@@ -219,6 +219,12 @@
     },
     {
       "date": "2026-12-15",
+      "organic_share_pct": 0.9,
+      "organic_holders": 11,
+      "reported_holders": 1272
+    },
+    {
+      "date": "2026-12-16",
       "organic_share_pct": 0.9,
       "organic_holders": 11,
       "reported_holders": 1272
