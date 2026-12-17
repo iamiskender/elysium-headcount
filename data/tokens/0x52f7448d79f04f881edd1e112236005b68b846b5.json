@@ -2,10 +2,10 @@
   "address": "0x52f7448D79f04F881Edd1E112236005B68B846B5",
   "symbol": "ANGEL",
   "name": "ELYSIUM ANGEL",
-  "snapshot": "2026-12-16T20:06:59.408516+00:00",
+  "snapshot": "2026-12-17T15:37:52.464010+00:00",
   "latest": {
     "status": "ok",
-    "family": "F15",
+    "family": "F16",
     "family_size": 2,
     "symbol": "ANGEL",
     "name": "ELYSIUM ANGEL",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 80.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 12332.75,
+    "market_cap_usd": 13033.46,
     "holders_fetched": 667,
     "transfers_fetched": 1774
   },
@@ -183,6 +183,12 @@
     },
     {
       "date": "2026-12-16",
+      "organic_share_pct": 4.1,
+      "organic_holders": 27,
+      "reported_holders": 667
+    },
+    {
+      "date": "2026-12-17",
       "organic_share_pct": 4.1,
       "organic_holders": 27,
       "reported_holders": 667

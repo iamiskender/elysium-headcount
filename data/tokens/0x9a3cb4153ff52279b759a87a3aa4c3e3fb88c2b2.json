@@ -2,7 +2,7 @@
   "address": "0x9A3cb4153fF52279B759a87A3aa4c3E3fb88C2b2",
   "symbol": "JEFF",
   "name": "joff",
-  "snapshot": "2026-12-16T20:06:59.408516+00:00",
+  "snapshot": "2026-12-17T15:37:52.464010+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4114.63,
+    "market_cap_usd": 4345.01,
     "holders_fetched": 1249,
     "transfers_fetched": 1326
   },
@@ -207,6 +207,12 @@
     },
     {
       "date": "2026-12-16",
+      "organic_share_pct": 0.2,
+      "organic_holders": 2,
+      "reported_holders": 1249
+    },
+    {
+      "date": "2026-12-17",
       "organic_share_pct": 0.2,
       "organic_holders": 2,
       "reported_holders": 1249

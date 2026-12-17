@@ -2,7 +2,7 @@
   "address": "0x59e1e0Ce062cF591e1B228e41aC1cbc437d97Ad6",
   "symbol": "CROWN",
   "name": "Crowned Doge Millions",
-  "snapshot": "2026-12-16T20:06:59.408516+00:00",
+  "snapshot": "2026-12-17T15:37:52.464010+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4237.86,
+    "market_cap_usd": 4475.14,
     "holders_fetched": 853,
     "transfers_fetched": 855
   },
@@ -183,6 +183,12 @@
     },
     {
       "date": "2026-12-16",
+      "organic_share_pct": 3.3,
+      "organic_holders": 28,
+      "reported_holders": 853
+    },
+    {
+      "date": "2026-12-17",
       "organic_share_pct": 3.3,
       "organic_holders": 28,
       "reported_holders": 853

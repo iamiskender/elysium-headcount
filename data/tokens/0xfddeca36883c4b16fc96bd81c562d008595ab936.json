@@ -2,7 +2,7 @@
   "address": "0xFDDeca36883C4B16fc96BD81c562d008595Ab936",
   "symbol": "CHIM",
   "name": "Chimera Chain",
-  "snapshot": "2026-12-16T20:06:59.408516+00:00",
+  "snapshot": "2026-12-17T15:37:52.464010+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 1179,
     "clone_wallets": 526,
     "largest_cluster": 58,
-    "cross_token_wallets": 1089,
+    "cross_token_wallets": 1090,
     "est_organic": 62,
     "quality_pct": 5.3,
     "pool_share_pct": 64.5,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 8651.49,
+    "market_cap_usd": 9143.04,
     "holders_fetched": 1181,
     "transfers_fetched": 1188
   },
@@ -183,6 +183,12 @@
     },
     {
       "date": "2026-12-16",
+      "organic_share_pct": 5.3,
+      "organic_holders": 62,
+      "reported_holders": 1181
+    },
+    {
+      "date": "2026-12-17",
       "organic_share_pct": 5.3,
       "organic_holders": 62,
       "reported_holders": 1181

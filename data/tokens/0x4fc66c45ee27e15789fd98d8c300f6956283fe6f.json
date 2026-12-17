@@ -2,7 +2,7 @@
   "address": "0x4Fc66C45Ee27E15789fD98d8C300F6956283FE6F",
   "symbol": "Rena",
   "name": "Rena Labs",
-  "snapshot": "2026-12-16T20:06:59.408516+00:00",
+  "snapshot": "2026-12-17T15:37:52.464010+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -183,6 +183,12 @@
     },
     {
       "date": "2026-12-16",
+      "organic_share_pct": 8.1,
+      "organic_holders": 12,
+      "reported_holders": 149
+    },
+    {
+      "date": "2026-12-17",
       "organic_share_pct": 8.1,
       "organic_holders": 12,
       "reported_holders": 149

@@ -2,7 +2,7 @@
   "address": "0xeaAFe7d520f2D617769433f2b52d5723D162B51D",
   "symbol": "FROG",
   "name": "Frog Inu",
-  "snapshot": "2026-12-16T20:06:59.408516+00:00",
+  "snapshot": "2026-12-17T15:37:52.464010+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,8 +14,8 @@
     "eoa_holders": 5464,
     "clone_wallets": 3059,
     "largest_cluster": 367,
-    "cross_token_wallets": 3332,
-    "est_organic": 966,
+    "cross_token_wallets": 3334,
+    "est_organic": 965,
     "quality_pct": 17.7,
     "pool_share_pct": 0.8,
     "top_eoa_share_pct": 97.4,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 33.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 1434486.84,
+    "market_cap_usd": 1515990.69,
     "holders_fetched": 5466,
     "transfers_fetched": 2000
   },
@@ -185,6 +185,12 @@
       "date": "2026-12-16",
       "organic_share_pct": 17.7,
       "organic_holders": 966,
+      "reported_holders": 5466
+    },
+    {
+      "date": "2026-12-17",
+      "organic_share_pct": 17.7,
+      "organic_holders": 965,
       "reported_holders": 5466
     }
   ],
