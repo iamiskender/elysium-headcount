@@ -2,7 +2,7 @@
   "address": "0x4F6bcadCc56F822A9438FFAaCF12a6C3B365c33d",
   "symbol": "HFUN",
   "name": "Hype Fun",
-  "snapshot": "2026-12-17T15:37:52.464010+00:00",
+  "snapshot": "2026-12-18T15:24:42.244281+00:00",
   "latest": {
     "status": "ok",
     "family": "F14",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 46.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 2723.48,
+    "market_cap_usd": 2647.11,
     "holders_fetched": 2085,
     "transfers_fetched": 2000
   },
@@ -75,6 +75,12 @@
     },
     {
       "date": "2026-12-17",
+      "organic_share_pct": 1.0,
+      "organic_holders": 20,
+      "reported_holders": 2085
+    },
+    {
+      "date": "2026-12-18",
       "organic_share_pct": 1.0,
       "organic_holders": 20,
       "reported_holders": 2085

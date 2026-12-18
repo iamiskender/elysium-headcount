@@ -2,7 +2,7 @@
   "address": "0x0F3806cb1e08b4ad5717e3ee5616193CDE6c124C",
   "symbol": "mule",
   "name": "dj yk",
-  "snapshot": "2026-12-17T15:37:52.464010+00:00",
+  "snapshot": "2026-12-18T15:24:42.244281+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 13.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 56887.4,
+    "market_cap_usd": 55248.95,
     "holders_fetched": 544,
     "transfers_fetched": 553
   },
@@ -189,6 +189,12 @@
     },
     {
       "date": "2026-12-17",
+      "organic_share_pct": 1.1,
+      "organic_holders": 6,
+      "reported_holders": 544
+    },
+    {
+      "date": "2026-12-18",
       "organic_share_pct": 1.1,
       "organic_holders": 6,
       "reported_holders": 544
