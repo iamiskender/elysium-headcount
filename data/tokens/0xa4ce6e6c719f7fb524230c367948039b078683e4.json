@@ -2,7 +2,7 @@
   "address": "0xa4CE6e6C719f7FB524230C367948039b078683E4",
   "symbol": "Oxy-USDC",
   "name": "Oxy USDC",
-  "snapshot": "2026-12-19T15:05:42.030274+00:00",
+  "snapshot": "2026-12-20T15:08:22.926504+00:00",
   "latest": {
     "status": "partial",
     "family": "",
@@ -22,7 +22,7 @@
     "pool_buys_seen": 22,
     "burst_6h_pct": 54.5,
     "ladder_pct": 100.0,
-    "buy_only_pct": 13.0,
+    "buy_only_pct": 9.1,
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,

@@ -2,7 +2,7 @@
   "address": "0xD1c4d922939Ca7dA6d9D50F8269331E53D2Ba334",
   "symbol": "FBYTE",
   "name": "FireByte",
-  "snapshot": "2026-12-19T15:05:42.030274+00:00",
+  "snapshot": "2026-12-20T15:08:22.926504+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5611.59,
+    "market_cap_usd": 5642.12,
     "holders_fetched": 769,
     "transfers_fetched": 783
   },
@@ -201,6 +201,12 @@
     },
     {
       "date": "2026-12-19",
+      "organic_share_pct": 1.0,
+      "organic_holders": 8,
+      "reported_holders": 769
+    },
+    {
+      "date": "2026-12-20",
       "organic_share_pct": 1.0,
       "organic_holders": 8,
       "reported_holders": 769

@@ -2,7 +2,7 @@
   "address": "0x41Bcd34D76faBdcae340eaD0D68f92Fee8CB5aa6",
   "symbol": "Sauce",
   "name": "Sauce Labs",
-  "snapshot": "2026-12-19T15:05:42.030274+00:00",
+  "snapshot": "2026-12-20T15:08:22.926504+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -201,6 +201,12 @@
     },
     {
       "date": "2026-12-19",
+      "organic_share_pct": 10.3,
+      "organic_holders": 16,
+      "reported_holders": 156
+    },
+    {
+      "date": "2026-12-20",
       "organic_share_pct": 10.3,
       "organic_holders": 16,
       "reported_holders": 156
