@@ -2,7 +2,7 @@
   "address": "0x6a68dC75aa7b86f2D2866240a63A5036bcC6E9f3",
   "symbol": "RM",
   "name": "Rig Mbappe",
-  "snapshot": "2026-12-20T15:08:22.926504+00:00",
+  "snapshot": "2026-12-21T16:25:19.207430+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4566.53,
+    "market_cap_usd": 4551.72,
     "holders_fetched": 626,
     "transfers_fetched": 630
   },
@@ -207,6 +207,12 @@
     },
     {
       "date": "2026-12-20",
+      "organic_share_pct": 7.4,
+      "organic_holders": 46,
+      "reported_holders": 626
+    },
+    {
+      "date": "2026-12-21",
       "organic_share_pct": 7.4,
       "organic_holders": 46,
       "reported_holders": 626

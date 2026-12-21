@@ -1,12 +1,12 @@
 {
-  "snapshot": "2026-12-20T15:08:22.926504+00:00",
+  "snapshot": "2026-12-21T16:25:19.207430+00:00",
   "totals": {
     "tokens": 482,
     "raw": 426649,
     "eoa": 426020,
     "organic": 48203
   },
-  "days_recorded": 37,
+  "days_recorded": 38,
   "tokens": [
     {
       "address": "0x5a5F20682B20A06aD81e840c85773Ea823624637",

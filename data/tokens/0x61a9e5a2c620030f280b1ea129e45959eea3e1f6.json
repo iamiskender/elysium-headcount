@@ -2,7 +2,7 @@
   "address": "0x61a9e5a2C620030f280B1Ea129e45959EeA3e1f6",
   "symbol": "SUBFROST",
   "name": "SUBFROST",
-  "snapshot": "2026-12-20T15:08:22.926504+00:00",
+  "snapshot": "2026-12-21T16:25:19.207430+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -207,6 +207,12 @@
     },
     {
       "date": "2026-12-20",
+      "organic_share_pct": 8.9,
+      "organic_holders": 13,
+      "reported_holders": 147
+    },
+    {
+      "date": "2026-12-21",
       "organic_share_pct": 8.9,
       "organic_holders": 13,
       "reported_holders": 147

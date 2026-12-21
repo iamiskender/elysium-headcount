@@ -2,7 +2,7 @@
   "address": "0x7666051F8F58Aa1Bc0dAD46A1B0ebf1F2584866A",
   "symbol": "ANGEL2",
   "name": "Angel2",
-  "snapshot": "2026-12-20T15:08:22.926504+00:00",
+  "snapshot": "2026-12-21T16:25:19.207430+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5272.88,
+    "market_cap_usd": 5255.78,
     "holders_fetched": 853,
     "transfers_fetched": 888
   },
@@ -207,6 +207,12 @@
     },
     {
       "date": "2026-12-20",
+      "organic_share_pct": 3.4,
+      "organic_holders": 29,
+      "reported_holders": 853
+    },
+    {
+      "date": "2026-12-21",
       "organic_share_pct": 3.4,
       "organic_holders": 29,
       "reported_holders": 853

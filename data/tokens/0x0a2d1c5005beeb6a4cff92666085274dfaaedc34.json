@@ -2,7 +2,7 @@
   "address": "0x0a2D1C5005BeeB6a4CfF92666085274dFAaEDC34",
   "symbol": "spoodermon",
   "name": "spoodermon",
-  "snapshot": "2026-12-20T15:08:22.926504+00:00",
+  "snapshot": "2026-12-21T16:25:19.207430+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -207,6 +207,12 @@
     },
     {
       "date": "2026-12-20",
+      "organic_share_pct": 8.6,
+      "organic_holders": 13,
+      "reported_holders": 152
+    },
+    {
+      "date": "2026-12-21",
       "organic_share_pct": 8.6,
       "organic_holders": 13,
       "reported_holders": 152
