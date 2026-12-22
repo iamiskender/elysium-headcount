@@ -2,7 +2,7 @@
   "address": "0xbBcBA9ea171314C0f322686739da95Af68eFD12d",
   "symbol": "POS",
   "name": "Pos",
-  "snapshot": "2026-12-21T16:25:19.207430+00:00",
+  "snapshot": "2026-12-22T16:02:42.646792+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4386.91,
+    "market_cap_usd": 4350.85,
     "holders_fetched": 217,
     "transfers_fetched": 365
   },
@@ -213,6 +213,12 @@
     },
     {
       "date": "2026-12-21",
+      "organic_share_pct": 54.0,
+      "organic_holders": 116,
+      "reported_holders": 217
+    },
+    {
+      "date": "2026-12-22",
       "organic_share_pct": 54.0,
       "organic_holders": 116,
       "reported_holders": 217

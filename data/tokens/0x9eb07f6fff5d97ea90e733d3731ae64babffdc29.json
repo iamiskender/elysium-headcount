@@ -2,7 +2,7 @@
   "address": "0x9eB07F6Fff5d97ea90e733d3731Ae64BaBFfDc29",
   "symbol": "RING",
   "name": "ring",
-  "snapshot": "2026-12-21T16:25:19.207430+00:00",
+  "snapshot": "2026-12-22T16:02:42.646792+00:00",
   "latest": {
     "status": "ok",
     "family": "F11",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4872.75,
+    "market_cap_usd": 4832.7,
     "holders_fetched": 298,
     "transfers_fetched": 808
   },
@@ -219,6 +219,12 @@
     },
     {
       "date": "2026-12-21",
+      "organic_share_pct": 11.1,
+      "organic_holders": 33,
+      "reported_holders": 298
+    },
+    {
+      "date": "2026-12-22",
       "organic_share_pct": 11.1,
       "organic_holders": 33,
       "reported_holders": 298

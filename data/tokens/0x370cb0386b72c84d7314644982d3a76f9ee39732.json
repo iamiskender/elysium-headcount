@@ -2,7 +2,7 @@
   "address": "0x370cB0386B72c84D7314644982D3A76F9ee39732",
   "symbol": "SW",
   "name": "Spartan Warriors",
-  "snapshot": "2026-12-21T16:25:19.207430+00:00",
+  "snapshot": "2026-12-22T16:02:42.646792+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 80.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5270.93,
+    "market_cap_usd": 5227.61,
     "holders_fetched": 1259,
     "transfers_fetched": 1896
   },
@@ -213,6 +213,12 @@
     },
     {
       "date": "2026-12-21",
+      "organic_share_pct": 6.4,
+      "organic_holders": 81,
+      "reported_holders": 1259
+    },
+    {
+      "date": "2026-12-22",
       "organic_share_pct": 6.4,
       "organic_holders": 81,
       "reported_holders": 1259
