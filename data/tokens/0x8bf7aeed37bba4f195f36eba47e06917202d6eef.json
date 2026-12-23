@@ -2,7 +2,7 @@
   "address": "0x8bf7AeEd37bba4F195f36Eba47e06917202d6eEf",
   "symbol": "AERIS",
   "name": "LaFulanaDeMidgar",
-  "snapshot": "2026-12-22T16:02:42.646792+00:00",
+  "snapshot": "2026-12-23T16:07:12.806179+00:00",
   "latest": {
     "status": "ok",
     "family": "F5",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 33.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 93789.63,
+    "market_cap_usd": 94808.31,
     "holders_fetched": 6395,
     "transfers_fetched": 2000
   },
@@ -219,6 +219,12 @@
     },
     {
       "date": "2026-12-22",
+      "organic_share_pct": 1.0,
+      "organic_holders": 67,
+      "reported_holders": 6395
+    },
+    {
+      "date": "2026-12-23",
       "organic_share_pct": 1.0,
       "organic_holders": 67,
       "reported_holders": 6395

@@ -2,7 +2,7 @@
   "address": "0xa3A7bC5F00D241C3dC6173F97838978286D4fa9e",
   "symbol": "SnarkSTR",
   "name": "SnarkSTR",
-  "snapshot": "2026-12-22T16:02:42.646792+00:00",
+  "snapshot": "2026-12-23T16:07:12.806179+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -219,6 +219,12 @@
     },
     {
       "date": "2026-12-22",
+      "organic_share_pct": 7.8,
+      "organic_holders": 12,
+      "reported_holders": 154
+    },
+    {
+      "date": "2026-12-23",
       "organic_share_pct": 7.8,
       "organic_holders": 12,
       "reported_holders": 154
