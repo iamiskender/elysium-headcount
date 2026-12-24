@@ -2,7 +2,7 @@
   "address": "0x8f550027cA1B5b45cB01Aa9d5d172166a275Ddba",
   "symbol": "punk",
   "name": "elysiumpunk",
-  "snapshot": "2026-12-23T16:07:12.806179+00:00",
+  "snapshot": "2026-12-24T16:19:59.671171+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 20495.24,
+    "market_cap_usd": 21511.76,
     "holders_fetched": 1189,
     "transfers_fetched": 1254
   },
@@ -225,6 +225,12 @@
     },
     {
       "date": "2026-12-23",
+      "organic_share_pct": 1.2,
+      "organic_holders": 14,
+      "reported_holders": 1189
+    },
+    {
+      "date": "2026-12-24",
       "organic_share_pct": 1.2,
       "organic_holders": 14,
       "reported_holders": 1189

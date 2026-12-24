@@ -2,7 +2,7 @@
   "address": "0xaeC35586B8a6C1F71B313966570Ee2DDC96542B6",
   "symbol": "MILADY",
   "name": "Milady Maker",
-  "snapshot": "2026-12-23T16:07:12.806179+00:00",
+  "snapshot": "2026-12-24T16:19:59.671171+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 1764,
     "clone_wallets": 909,
     "largest_cluster": 103,
-    "cross_token_wallets": 1373,
+    "cross_token_wallets": 1374,
     "est_organic": 267,
     "quality_pct": 15.1,
     "pool_share_pct": 58.3,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 9190.23,
+    "market_cap_usd": 9646.04,
     "holders_fetched": 1766,
     "transfers_fetched": 2000
   },
@@ -225,6 +225,12 @@
     },
     {
       "date": "2026-12-23",
+      "organic_share_pct": 15.1,
+      "organic_holders": 267,
+      "reported_holders": 1766
+    },
+    {
+      "date": "2026-12-24",
       "organic_share_pct": 15.1,
       "organic_holders": 267,
       "reported_holders": 1766

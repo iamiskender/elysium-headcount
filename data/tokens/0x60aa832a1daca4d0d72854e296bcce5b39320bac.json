@@ -2,7 +2,7 @@
   "address": "0x60aa832a1daca4d0d72854e296bcCe5B39320bAc",
   "symbol": "pkn",
   "name": "punk win",
-  "snapshot": "2026-12-23T16:07:12.806179+00:00",
+  "snapshot": "2026-12-24T16:19:59.671171+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 628,
     "clone_wallets": 617,
     "largest_cluster": 206,
-    "cross_token_wallets": 615,
+    "cross_token_wallets": 619,
     "est_organic": 4,
     "quality_pct": 0.6,
     "pool_share_pct": 29.3,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 33.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 29000.17,
+    "market_cap_usd": 30438.5,
     "holders_fetched": 629,
     "transfers_fetched": 652
   },
@@ -225,6 +225,12 @@
     },
     {
       "date": "2026-12-23",
+      "organic_share_pct": 0.6,
+      "organic_holders": 4,
+      "reported_holders": 629
+    },
+    {
+      "date": "2026-12-24",
       "organic_share_pct": 0.6,
       "organic_holders": 4,
       "reported_holders": 629

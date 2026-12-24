@@ -2,7 +2,7 @@
   "address": "0x6a7CF3fFb57AC7450fa90c218b5B16a183104109",
   "symbol": "PUP",
   "name": "MOONPUP",
-  "snapshot": "2026-12-23T16:07:12.806179+00:00",
+  "snapshot": "2026-12-24T16:19:59.671171+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 2175,
     "clone_wallets": 1800,
     "largest_cluster": 205,
-    "cross_token_wallets": 2128,
+    "cross_token_wallets": 2129,
     "est_organic": 16,
     "quality_pct": 0.7,
     "pool_share_pct": 64.7,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 40.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5936.33,
+    "market_cap_usd": 6230.76,
     "holders_fetched": 2176,
     "transfers_fetched": 2000
   },
@@ -225,6 +225,12 @@
     },
     {
       "date": "2026-12-23",
+      "organic_share_pct": 0.7,
+      "organic_holders": 16,
+      "reported_holders": 2176
+    },
+    {
+      "date": "2026-12-24",
       "organic_share_pct": 0.7,
       "organic_holders": 16,
       "reported_holders": 2176

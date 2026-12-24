@@ -2,7 +2,7 @@
   "address": "0x8a2201953AF29e8BE7700bcB53dA3ce5caD18726",
   "symbol": "KALOS",
   "name": "KALOS",
-  "snapshot": "2026-12-23T16:07:12.806179+00:00",
+  "snapshot": "2026-12-24T16:19:59.671171+00:00",
   "latest": {
     "status": "partial",
     "family": "",
@@ -21,11 +21,11 @@
     "top_eoa_share_pct": 70.4,
     "pool_buys_seen": 1003,
     "burst_6h_pct": 100.0,
-    "ladder_pct": 91.7,
-    "buy_only_pct": 0.9,
+    "ladder_pct": 82.6,
+    "buy_only_pct": 1.0,
     "farm_sample_pct": 86.7,
     "farm_sample_n": 15,
-    "volume_24h_usd": 480.2,
+    "volume_24h_usd": 261.07,
     "market_cap_usd": 629568846.93,
     "holders_fetched": 10000,
     "transfers_fetched": 2000
