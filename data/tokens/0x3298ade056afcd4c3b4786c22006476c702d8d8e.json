@@ -2,7 +2,7 @@
   "address": "0x3298aDe056AFCD4C3b4786C22006476c702D8D8e",
   "symbol": "BRN",
   "name": "BURN",
-  "snapshot": "2026-12-24T16:19:59.671171+00:00",
+  "snapshot": "2026-12-25T16:22:30.504525+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 38298.71,
+    "market_cap_usd": 38539.9,
     "holders_fetched": 1551,
     "transfers_fetched": 1601
   },
@@ -231,6 +231,12 @@
     },
     {
       "date": "2026-12-24",
+      "organic_share_pct": 9.9,
+      "organic_holders": 153,
+      "reported_holders": 1551
+    },
+    {
+      "date": "2026-12-25",
       "organic_share_pct": 9.9,
       "organic_holders": 153,
       "reported_holders": 1551

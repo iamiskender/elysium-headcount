@@ -2,7 +2,7 @@
   "address": "0x378BCC6827483d176473AddC279d19A8Ea3ad752",
   "symbol": "RHSL",
   "name": "Rehearsal",
-  "snapshot": "2026-12-24T16:19:59.671171+00:00",
+  "snapshot": "2026-12-25T16:22:30.504525+00:00",
   "latest": {
     "status": "partial",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 20.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 337781.67,
+    "market_cap_usd": 339908.87,
     "holders_fetched": 10000,
     "transfers_fetched": 2000
   },
