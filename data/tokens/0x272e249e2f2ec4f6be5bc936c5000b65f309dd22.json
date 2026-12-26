@@ -2,7 +2,7 @@
   "address": "0x272e249e2f2ec4f6BE5bC936c5000b65F309Dd22",
   "symbol": "primus",
   "name": "primus labs",
-  "snapshot": "2026-12-25T16:22:30.504525+00:00",
+  "snapshot": "2026-12-26T16:01:39.598207+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 53.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4345.6,
+    "market_cap_usd": 4269.55,
     "holders_fetched": 1842,
     "transfers_fetched": 2000
   },
@@ -237,6 +237,12 @@
     },
     {
       "date": "2026-12-25",
+      "organic_share_pct": 4.8,
+      "organic_holders": 88,
+      "reported_holders": 1842
+    },
+    {
+      "date": "2026-12-26",
       "organic_share_pct": 4.8,
       "organic_holders": 88,
       "reported_holders": 1842

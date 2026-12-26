@@ -2,7 +2,7 @@
   "address": "0xc173C97C74894Cc8087fc028c948f33AC2bf03DD",
   "symbol": "DOGE",
   "name": "dogecoin",
-  "snapshot": "2026-12-25T16:22:30.504525+00:00",
+  "snapshot": "2026-12-26T16:01:39.598207+00:00",
   "latest": {
     "status": "ok",
     "family": "F9",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 7008.88,
+    "market_cap_usd": 6887.71,
     "holders_fetched": 236,
     "transfers_fetched": 2000
   },
@@ -249,6 +249,12 @@
     },
     {
       "date": "2026-12-25",
+      "organic_share_pct": 13.2,
+      "organic_holders": 31,
+      "reported_holders": 236
+    },
+    {
+      "date": "2026-12-26",
       "organic_share_pct": 13.2,
       "organic_holders": 31,
       "reported_holders": 236

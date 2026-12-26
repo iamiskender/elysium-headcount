@@ -2,7 +2,7 @@
   "address": "0xf5F33b0Bf839cb84D932dF796d3b955653a46797",
   "symbol": "KPURR",
   "name": "kPurr",
-  "snapshot": "2026-12-25T16:22:30.504525+00:00",
+  "snapshot": "2026-12-26T16:01:39.598207+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 11149.46,
+    "market_cap_usd": 10954.33,
     "holders_fetched": 2136,
     "transfers_fetched": 2000
   },
@@ -249,6 +249,12 @@
     },
     {
       "date": "2026-12-25",
+      "organic_share_pct": 40.5,
+      "organic_holders": 864,
+      "reported_holders": 2136
+    },
+    {
+      "date": "2026-12-26",
       "organic_share_pct": 40.5,
       "organic_holders": 864,
       "reported_holders": 2136

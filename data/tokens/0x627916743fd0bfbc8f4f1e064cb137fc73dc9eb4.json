@@ -2,7 +2,7 @@
   "address": "0x627916743fd0bfbC8f4f1E064cB137Fc73Dc9Eb4",
   "symbol": "cutebunny",
   "name": "Cute Bunny",
-  "snapshot": "2026-12-25T16:22:30.504525+00:00",
+  "snapshot": "2026-12-26T16:01:39.598207+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 6.7,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4292.29,
+    "market_cap_usd": 4218.09,
     "holders_fetched": 643,
     "transfers_fetched": 687
   },
@@ -237,6 +237,12 @@
     },
     {
       "date": "2026-12-25",
+      "organic_share_pct": 1.7,
+      "organic_holders": 11,
+      "reported_holders": 643
+    },
+    {
+      "date": "2026-12-26",
       "organic_share_pct": 1.7,
       "organic_holders": 11,
       "reported_holders": 643
