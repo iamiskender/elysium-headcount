@@ -2,7 +2,7 @@
   "address": "0x1fd99198cAccDE08Ad9383aade3D6c11be71E4f3",
   "symbol": "TCT",
   "name": "thaocute1998",
-  "snapshot": "2026-12-26T16:01:39.598207+00:00",
+  "snapshot": "2026-12-27T16:06:25.098509+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5000.63,
+    "market_cap_usd": 5019.99,
     "holders_fetched": 1273,
     "transfers_fetched": 2000
   },
@@ -279,6 +279,12 @@
     },
     {
       "date": "2026-12-26",
+      "organic_share_pct": 0.8,
+      "organic_holders": 10,
+      "reported_holders": 1273
+    },
+    {
+      "date": "2026-12-27",
       "organic_share_pct": 0.8,
       "organic_holders": 10,
       "reported_holders": 1273
