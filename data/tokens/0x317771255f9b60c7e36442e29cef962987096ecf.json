@@ -2,7 +2,7 @@
   "address": "0x317771255F9B60C7E36442E29cef962987096eCf",
   "symbol": "Gomocat",
   "name": "Gomocat",
-  "snapshot": "2026-12-27T16:06:25.098509+00:00",
+  "snapshot": "2026-12-28T17:34:44.656058+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -249,6 +249,12 @@
     },
     {
       "date": "2026-12-27",
+      "organic_share_pct": 6.1,
+      "organic_holders": 9,
+      "reported_holders": 149
+    },
+    {
+      "date": "2026-12-28",
       "organic_share_pct": 6.1,
       "organic_holders": 9,
       "reported_holders": 149

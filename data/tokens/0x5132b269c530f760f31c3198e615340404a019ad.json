@@ -2,7 +2,7 @@
   "address": "0x5132B269c530F760F31c3198E615340404A019ad",
   "symbol": "pop",
   "name": "Pop Social",
-  "snapshot": "2026-12-27T16:06:25.098509+00:00",
+  "snapshot": "2026-12-28T17:34:44.656058+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -249,6 +249,12 @@
     },
     {
       "date": "2026-12-27",
+      "organic_share_pct": 12.8,
+      "organic_holders": 20,
+      "reported_holders": 157
+    },
+    {
+      "date": "2026-12-28",
       "organic_share_pct": 12.8,
       "organic_holders": 20,
       "reported_holders": 157
