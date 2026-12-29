@@ -2,7 +2,7 @@
   "address": "0xBe22Ae791C0699C320999A9b8bEb443b1Bd7Bb39",
   "symbol": "MoneyFi",
   "name": "MoneyFi",
-  "snapshot": "2026-12-28T17:34:44.656058+00:00",
+  "snapshot": "2026-12-29T17:01:59.293939+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -255,6 +255,12 @@
     },
     {
       "date": "2026-12-28",
+      "organic_share_pct": 12.5,
+      "organic_holders": 20,
+      "reported_holders": 161
+    },
+    {
+      "date": "2026-12-29",
       "organic_share_pct": 12.5,
       "organic_holders": 20,
       "reported_holders": 161

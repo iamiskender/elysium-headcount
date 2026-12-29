@@ -2,7 +2,7 @@
   "address": "0xE35b71218797F415F002e24ed52c9d307341D286",
   "symbol": "FRONK",
   "name": "FRONK",
-  "snapshot": "2026-12-28T17:34:44.656058+00:00",
+  "snapshot": "2026-12-29T17:01:59.293939+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 23972.63,
+    "market_cap_usd": 23935.19,
     "holders_fetched": 2000,
     "transfers_fetched": 2000
   },
@@ -267,6 +267,12 @@
     },
     {
       "date": "2026-12-28",
+      "organic_share_pct": 43.9,
+      "organic_holders": 877,
+      "reported_holders": 2000
+    },
+    {
+      "date": "2026-12-29",
       "organic_share_pct": 43.9,
       "organic_holders": 877,
       "reported_holders": 2000
