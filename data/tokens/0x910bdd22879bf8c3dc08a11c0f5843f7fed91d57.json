@@ -2,7 +2,7 @@
   "address": "0x910BdD22879BF8C3dc08a11C0f5843f7feD91d57",
   "symbol": "TOMMY",
   "name": "mascot of ascend",
-  "snapshot": "2026-12-30T16:35:24.832268+00:00",
+  "snapshot": "2026-12-31T16:50:15.247061+00:00",
   "latest": {
     "status": "ok",
     "family": "F10",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 12398.13,
+    "market_cap_usd": 13600.6,
     "holders_fetched": 541,
     "transfers_fetched": 1591
   },
@@ -303,6 +303,12 @@
     },
     {
       "date": "2026-12-30",
+      "organic_share_pct": 22.0,
+      "organic_holders": 119,
+      "reported_holders": 541
+    },
+    {
+      "date": "2026-12-31",
       "organic_share_pct": 22.0,
       "organic_holders": 119,
       "reported_holders": 541
