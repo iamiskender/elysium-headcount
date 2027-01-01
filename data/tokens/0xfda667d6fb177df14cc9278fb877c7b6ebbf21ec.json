@@ -2,7 +2,7 @@
   "address": "0xfda667D6fB177Df14CC9278Fb877c7B6eBbf21EC",
   "symbol": "Bankai",
   "name": "Bankai",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 4.9,
+      "organic_holders": 7,
+      "reported_holders": 145
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 4.9,
       "organic_holders": 7,
       "reported_holders": 145

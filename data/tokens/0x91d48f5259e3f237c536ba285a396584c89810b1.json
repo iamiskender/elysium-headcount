@@ -2,7 +2,7 @@
   "address": "0x91d48F5259E3f237c536bA285A396584C89810b1",
   "symbol": "Glyph",
   "name": "Glyph Universe",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 10.6,
+      "organic_holders": 16,
+      "reported_holders": 152
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 10.6,
       "organic_holders": 16,
       "reported_holders": 152

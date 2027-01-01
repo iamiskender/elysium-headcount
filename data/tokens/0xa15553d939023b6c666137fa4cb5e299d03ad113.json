@@ -2,7 +2,7 @@
   "address": "0xa15553d939023B6c666137fA4cB5e299D03ad113",
   "symbol": "MLG",
   "name": "Mrlegend",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": null,
     "farm_sample_n": 0,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4406.96,
+    "market_cap_usd": 4469.53,
     "holders_fetched": 115,
     "transfers_fetched": 115
   },
@@ -225,6 +225,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 67.3,
+      "organic_holders": 76,
+      "reported_holders": 115
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 67.3,
       "organic_holders": 76,
       "reported_holders": 115

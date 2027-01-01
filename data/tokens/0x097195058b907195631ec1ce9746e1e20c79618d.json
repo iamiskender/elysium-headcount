@@ -2,7 +2,7 @@
   "address": "0x097195058B907195631Ec1ce9746E1e20C79618D",
   "symbol": "Suno",
   "name": "Suno",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 6.3,
+      "organic_holders": 9,
+      "reported_holders": 143
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 6.3,
       "organic_holders": 9,
       "reported_holders": 143

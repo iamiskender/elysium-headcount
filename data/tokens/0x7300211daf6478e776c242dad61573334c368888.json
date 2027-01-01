@@ -2,7 +2,7 @@
   "address": "0x7300211dAf6478E776C242DAd61573334c368888",
   "symbol": "ELYS",
   "name": "Elys",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F7",
@@ -309,6 +309,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 2.1,
+      "organic_holders": 42,
+      "reported_holders": 1999
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 2.1,
       "organic_holders": 42,
       "reported_holders": 1999

@@ -2,7 +2,7 @@
   "address": "0x970F87329e34B8072E2e5fC9D20F5C9CdBa2d313",
   "symbol": "bnnn",
   "name": "NeonShark",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 60.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 65191.83,
+    "market_cap_usd": 66170.71,
     "holders_fetched": 1389,
     "transfers_fetched": 1420
   },
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 0.6,
+      "organic_holders": 9,
+      "reported_holders": 1389
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 0.6,
       "organic_holders": 9,
       "reported_holders": 1389

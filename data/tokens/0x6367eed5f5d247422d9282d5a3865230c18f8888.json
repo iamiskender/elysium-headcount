@@ -2,7 +2,7 @@
   "address": "0x6367eeD5F5D247422d9282D5a3865230c18f8888",
   "symbol": "EVRT",
   "name": "Elysium Verified Release Test",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F7",
@@ -309,6 +309,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 2.0,
+      "organic_holders": 41,
+      "reported_holders": 2053
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 2.0,
       "organic_holders": 41,
       "reported_holders": 2053

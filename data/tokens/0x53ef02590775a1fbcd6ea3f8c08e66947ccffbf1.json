@@ -2,7 +2,7 @@
   "address": "0x53ef02590775a1FBCD6Ea3f8C08E66947ccFfBf1",
   "symbol": "ChooChoo",
   "name": "ChooChoo",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 11.3,
+      "organic_holders": 17,
+      "reported_holders": 152
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 11.3,
       "organic_holders": 17,
       "reported_holders": 152

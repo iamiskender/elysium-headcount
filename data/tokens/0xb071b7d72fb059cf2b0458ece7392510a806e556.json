@@ -2,7 +2,7 @@
   "address": "0xb071B7d72Fb059CF2B0458EcE7392510A806e556",
   "symbol": "CEO",
   "name": "CEO",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F6",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5165.28,
+    "market_cap_usd": 5238.61,
     "holders_fetched": 1235,
     "transfers_fetched": 2000
   },
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 1.7,
+      "organic_holders": 21,
+      "reported_holders": 1235
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 1.7,
       "organic_holders": 21,
       "reported_holders": 1235

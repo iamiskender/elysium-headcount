@@ -2,7 +2,7 @@
   "address": "0x34d8a9E9b0Dac595fAC4E66F389c78D4201e2106",
   "symbol": "mingos",
   "name": "mingos",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 13.5,
+      "organic_holders": 22,
+      "reported_holders": 164
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 13.5,
       "organic_holders": 22,
       "reported_holders": 164

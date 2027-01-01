@@ -2,7 +2,7 @@
   "address": "0x272bfB4039f38c1F96C2458DAc02933Bc377a1a1",
   "symbol": "SpaceX",
   "name": "SpaceX",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 10.3,
+      "organic_holders": 16,
+      "reported_holders": 157
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 10.3,
       "organic_holders": 16,
       "reported_holders": 157

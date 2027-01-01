@@ -2,7 +2,7 @@
   "address": "0xf9fc7fc43712db665e5311535f0fAA7e2F2FeC8d",
   "symbol": "ATLAS",
   "name": "atlas",
-  "snapshot": "2026-12-31T16:50:15.247061+00:00",
+  "snapshot": "2027-01-01T16:57:51.003963+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 10992.98,
+    "market_cap_usd": 11197.59,
     "holders_fetched": 231,
     "transfers_fetched": 344
   },
@@ -273,6 +273,12 @@
     },
     {
       "date": "2026-12-31",
+      "organic_share_pct": 7.0,
+      "organic_holders": 16,
+      "reported_holders": 231
+    },
+    {
+      "date": "2027-01-01",
       "organic_share_pct": 7.0,
       "organic_holders": 16,
       "reported_holders": 231
