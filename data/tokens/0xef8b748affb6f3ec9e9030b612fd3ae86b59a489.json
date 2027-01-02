@@ -2,7 +2,7 @@
   "address": "0xeF8B748aFFb6F3EC9e9030b612Fd3Ae86b59A489",
   "symbol": "Trump",
   "name": "TRUMP",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,7 +14,7 @@
     "eoa_holders": 413,
     "clone_wallets": 401,
     "largest_cluster": 171,
-    "cross_token_wallets": 407,
+    "cross_token_wallets": 406,
     "est_organic": 5,
     "quality_pct": 1.2,
     "pool_share_pct": 54.8,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 60.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 8982.55,
+    "market_cap_usd": 8428.42,
     "holders_fetched": 414,
     "transfers_fetched": 418
   },
@@ -279,6 +279,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 1.2,
+      "organic_holders": 5,
+      "reported_holders": 414
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 1.2,
       "organic_holders": 5,
       "reported_holders": 414

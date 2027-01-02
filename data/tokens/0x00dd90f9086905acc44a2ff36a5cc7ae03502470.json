@@ -2,7 +2,7 @@
   "address": "0x00dD90f9086905Acc44a2Ff36A5cc7ae03502470",
   "symbol": "BARA",
   "name": "Sleepy Capybara",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "F8",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 13.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 3060.16,
+    "market_cap_usd": 2883.88,
     "holders_fetched": 1770,
     "transfers_fetched": 2000
   },
@@ -279,6 +279,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 0.4,
+      "organic_holders": 7,
+      "reported_holders": 1770
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 0.4,
       "organic_holders": 7,
       "reported_holders": 1770

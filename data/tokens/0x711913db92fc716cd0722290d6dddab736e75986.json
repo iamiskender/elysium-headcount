@@ -2,7 +2,7 @@
   "address": "0x711913Db92FC716Cd0722290d6DDdAb736E75986",
   "symbol": "POLY",
   "name": "Polyester",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 228,
     "clone_wallets": 50,
     "largest_cluster": 28,
-    "cross_token_wallets": 59,
-    "est_organic": 142,
-    "quality_pct": 62.3,
+    "cross_token_wallets": 58,
+    "est_organic": 143,
+    "quality_pct": 62.7,
     "pool_share_pct": 69.6,
     "top_eoa_share_pct": 26.2,
     "pool_buys_seen": 364,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 13.3,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5103.52,
+    "market_cap_usd": 4809.53,
     "holders_fetched": 230,
     "transfers_fetched": 368
   },
@@ -281,6 +281,12 @@
       "date": "2027-01-01",
       "organic_share_pct": 62.3,
       "organic_holders": 142,
+      "reported_holders": 230
+    },
+    {
+      "date": "2027-01-02",
+      "organic_share_pct": 62.7,
+      "organic_holders": 143,
       "reported_holders": 230
     }
   ],

@@ -2,7 +2,7 @@
   "address": "0xFAaFEee83F92aF4dAd491018E515105773dcC1D3",
   "symbol": "BNN",
   "name": "Banana",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -14,9 +14,9 @@
     "eoa_holders": 1188,
     "clone_wallets": 779,
     "largest_cluster": 77,
-    "cross_token_wallets": 1085,
-    "est_organic": 49,
-    "quality_pct": 4.1,
+    "cross_token_wallets": 1084,
+    "est_organic": 50,
+    "quality_pct": 4.2,
     "pool_share_pct": 67.5,
     "top_eoa_share_pct": 25.8,
     "pool_buys_seen": 1214,
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5568.89,
+    "market_cap_usd": 5248.09,
     "holders_fetched": 1190,
     "transfers_fetched": 1218
   },
@@ -281,6 +281,12 @@
       "date": "2027-01-01",
       "organic_share_pct": 4.1,
       "organic_holders": 49,
+      "reported_holders": 1190
+    },
+    {
+      "date": "2027-01-02",
+      "organic_share_pct": 4.2,
+      "organic_holders": 50,
       "reported_holders": 1190
     }
   ],

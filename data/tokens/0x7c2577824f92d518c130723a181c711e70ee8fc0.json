@@ -2,7 +2,7 @@
   "address": "0x7C2577824F92d518c130723A181C711e70eE8Fc0",
   "symbol": "LEGENDES",
   "name": "Legends of Atlas",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "F2",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 11605.56,
+    "market_cap_usd": 10889.61,
     "holders_fetched": 1258,
     "transfers_fetched": 1399
   },
@@ -321,6 +321,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 0.5,
+      "organic_holders": 6,
+      "reported_holders": 1258
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 0.5,
       "organic_holders": 6,
       "reported_holders": 1258

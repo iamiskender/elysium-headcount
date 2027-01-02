@@ -2,7 +2,7 @@
   "address": "0x5e31Ba6B889185eECa455C2C7E4A0fCd16D69299",
   "symbol": "MNC",
   "name": "MNC",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 0.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4610.89,
+    "market_cap_usd": 4345.28,
     "holders_fetched": 523,
     "transfers_fetched": 528
   },
@@ -279,6 +279,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 9.0,
+      "organic_holders": 47,
+      "reported_holders": 523
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 9.0,
       "organic_holders": 47,
       "reported_holders": 523

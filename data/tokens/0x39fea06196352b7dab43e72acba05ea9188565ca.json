@@ -2,7 +2,7 @@
   "address": "0x39feA06196352b7DAb43E72ACbA05Ea9188565cA",
   "symbol": "ASPHM",
   "name": "Asphodel Meadow",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 4690.54,
+    "market_cap_usd": 4420.34,
     "holders_fetched": 1054,
     "transfers_fetched": 1088
   },
@@ -237,6 +237,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 8.6,
+      "organic_holders": 91,
+      "reported_holders": 1054
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 8.6,
       "organic_holders": 91,
       "reported_holders": 1054

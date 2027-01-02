@@ -2,7 +2,7 @@
   "address": "0x9073B694a98509b5e0be5A4a981BaFb20ba3816C",
   "symbol": "BOMBO",
   "name": "Bombocat",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "F6",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 50157.73,
+    "market_cap_usd": 47063.48,
     "holders_fetched": 1491,
     "transfers_fetched": 2000
   },
@@ -279,6 +279,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 0.6,
+      "organic_holders": 9,
+      "reported_holders": 1491
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 0.6,
       "organic_holders": 9,
       "reported_holders": 1491

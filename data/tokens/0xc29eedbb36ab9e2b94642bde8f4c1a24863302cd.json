@@ -2,7 +2,7 @@
   "address": "0xc29EedbB36aB9E2B94642BDe8f4C1a24863302cD",
   "symbol": "CHAMELEON",
   "name": "CHAMELEON",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "F3",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 8179.36,
+    "market_cap_usd": 7674.77,
     "holders_fetched": 2827,
     "transfers_fetched": 2000
   },
@@ -291,6 +291,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 35.4,
+      "organic_holders": 1000,
+      "reported_holders": 2827
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 35.4,
       "organic_holders": 1000,
       "reported_holders": 2827

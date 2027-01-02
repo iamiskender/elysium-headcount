@@ -2,7 +2,7 @@
   "address": "0x8720c048739184127E2b968678D5eF646817feD0",
   "symbol": "Tucana",
   "name": "Tucana",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "F1",
@@ -279,6 +279,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 9.3,
+      "organic_holders": 14,
+      "reported_holders": 152
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 9.3,
       "organic_holders": 14,
       "reported_holders": 152

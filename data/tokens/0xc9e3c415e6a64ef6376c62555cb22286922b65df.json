@@ -2,7 +2,7 @@
   "address": "0xc9e3C415e6A64eF6376c62555CB22286922b65DF",
   "symbol": "PAIN",
   "name": "Max pain",
-  "snapshot": "2027-01-01T16:57:51.003963+00:00",
+  "snapshot": "2027-01-02T16:09:31.283254+00:00",
   "latest": {
     "status": "ok",
     "family": "F4",
@@ -26,7 +26,7 @@
     "farm_sample_pct": 100.0,
     "farm_sample_n": 15,
     "volume_24h_usd": 0.0,
-    "market_cap_usd": 5499.9,
+    "market_cap_usd": 5183.07,
     "holders_fetched": 819,
     "transfers_fetched": 858
   },
@@ -279,6 +279,12 @@
     },
     {
       "date": "2027-01-01",
+      "organic_share_pct": 3.7,
+      "organic_holders": 30,
+      "reported_holders": 819
+    },
+    {
+      "date": "2027-01-02",
       "organic_share_pct": 3.7,
       "organic_holders": 30,
       "reported_holders": 819
